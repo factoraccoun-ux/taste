@@ -1,0 +1,13 @@
+.blender/
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+dist/
+.env
+build/
+/out/
+art/cache/
+test-results/
+playwright-report/
+.pytest_cache/
