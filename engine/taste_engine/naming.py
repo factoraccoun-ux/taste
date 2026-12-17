@@ -10,7 +10,7 @@ _A = ["Low", "Still", "Late", "Small", "Quiet", "North", "Soft", "Long", "Dry", 
       "Night", "Field", "River", "Stone", "Linen", "Ember", "Hollow", "Even", "Slow", "Wide", "Second", "Lark",
       "Fable", "Harbour", "Orchard", "Dune", "Cellar", "Tidal", "August", "Winter", "Common", "Upper", "Paper"]
 _N = {
-    "mug": ["Cup", "Mug", "Beaker", "Pot", "Tumbler"],
+    "mug": ["Cup", "Mug", "Cup", "Mug", "Beaker"],
     "lamp": ["Lamp", "Light", "Lantern", "Glow", "Beacon"],
     "chair": ["Chair", "Seat", "Stool", "Lounger", "Perch"],
     "sunglasses": ["Shade", "Frame", "Glass", "Visor", "Lens"],

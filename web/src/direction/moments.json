@@ -1,0 +1,257 @@
+{
+  "_doc": "The five key moments, as data. Times in ms. Edit here or live in the tuning panel (?dev=1). Targets: light {shift, warm, lift}, turn {p}, line (show/hide), hint (show/hide), sound (play/tension), voice (say), presence (state).",
+  "first": {
+    "id": "first",
+    "feel": "Welcome without instruction. One quiet line, then the object takes over.",
+    "cues": [
+      {
+        "at": 700,
+        "target": "hint",
+        "do": "show",
+        "text": "Scroll. Stop when something stops you."
+      },
+      {
+        "at": 700,
+        "target": "voice",
+        "do": "say",
+        "line": "first_1",
+        "caption": ""
+      },
+      {
+        "at": 4600,
+        "target": "hint",
+        "do": "hide"
+      }
+    ]
+  },
+  "stop": {
+    "id": "stop",
+    "feel": "Being noticed, gently. The room leans in: light warms, the object turns to you, you learn you are not alone in wanting it.",
+    "cues": [
+      {
+        "at": 0,
+        "target": "presence",
+        "do": "state",
+        "state": "listen"
+      },
+      {
+        "at": 0,
+        "target": "sound",
+        "do": "play",
+        "name": "swell"
+      },
+      {
+        "at": 0,
+        "dur": 1400,
+        "target": "light",
+        "to": {
+          "shift": 1,
+          "warm": 1,
+          "lift": 1
+        },
+        "ease": "inout"
+      },
+      {
+        "at": 150,
+        "dur": 1700,
+        "target": "turn",
+        "to": {
+          "p": 1
+        },
+        "ease": "inout"
+      },
+      {
+        "at": 1000,
+        "target": "line",
+        "do": "show",
+        "text": "{stopped} people stopped here too."
+      },
+      {
+        "at": 2600,
+        "target": "presence",
+        "do": "state",
+        "state": "idle"
+      }
+    ]
+  },
+  "leave": {
+    "id": "leave",
+    "feel": "Letting go without fuss.",
+    "cues": [
+      {
+        "at": 0,
+        "target": "line",
+        "do": "hide"
+      },
+      {
+        "at": 0,
+        "dur": 380,
+        "target": "light",
+        "to": {
+          "shift": 0,
+          "warm": 0,
+          "lift": 0
+        },
+        "ease": "out"
+      },
+      {
+        "at": 0,
+        "dur": 380,
+        "target": "turn",
+        "to": {
+          "p": 0
+        },
+        "ease": "out"
+      }
+    ]
+  },
+  "drop": {
+    "id": "drop",
+    "feel": "Anticipation, then a small public triumph: enough people wanted this, so it will be made.",
+    "cues": [
+      {
+        "at": 0,
+        "target": "sound",
+        "do": "tension",
+        "value": 0.8
+      },
+      {
+        "at": 0,
+        "target": "presence",
+        "do": "state",
+        "state": "think"
+      },
+      {
+        "at": 0,
+        "dur": 900,
+        "target": "light",
+        "to": {
+          "shift": 0,
+          "warm": 0,
+          "lift": -0.6
+        },
+        "ease": "in"
+      },
+      {
+        "at": 1100,
+        "target": "sound",
+        "do": "play",
+        "name": "knock"
+      },
+      {
+        "at": 1100,
+        "dur": 700,
+        "target": "light",
+        "to": {
+          "shift": 1,
+          "warm": 1,
+          "lift": 1.4
+        },
+        "ease": "out"
+      },
+      {
+        "at": 1200,
+        "target": "presence",
+        "do": "state",
+        "state": "react"
+      },
+      {
+        "at": 1300,
+        "target": "line",
+        "do": "show",
+        "text": "This one crossed the line. It will be made."
+      },
+      {
+        "at": 1400,
+        "target": "voice",
+        "do": "say",
+        "line": "drop_1",
+        "caption": "This one crossed the line. It will be made."
+      },
+      {
+        "at": 1500,
+        "target": "sound",
+        "do": "tension",
+        "value": 0.2
+      },
+      {
+        "at": 3200,
+        "target": "presence",
+        "do": "state",
+        "state": "idle"
+      }
+    ]
+  },
+  "end": {
+    "id": "end",
+    "feel": "A natural close, like the lights dimming in a gallery. Satisfied, not cut off. No reason to keep scrolling.",
+    "cues": [
+      {
+        "at": 0,
+        "target": "sound",
+        "do": "tension",
+        "value": 0
+      },
+      {
+        "at": 0,
+        "dur": 1600,
+        "target": "light",
+        "to": {
+          "shift": 0,
+          "warm": 1,
+          "lift": -0.5
+        },
+        "ease": "inout"
+      },
+      {
+        "at": 0,
+        "target": "presence",
+        "do": "state",
+        "state": "talk"
+      },
+      {
+        "at": 300,
+        "target": "voice",
+        "do": "say",
+        "line": "end_1",
+        "caption": "That's the room for tonight."
+      },
+      {
+        "at": 2600,
+        "target": "presence",
+        "do": "state",
+        "state": "idle"
+      }
+    ]
+  },
+  "profile": {
+    "id": "profile",
+    "feel": "Recognition: 'that is me'. Each sentence arrives on its own, like a curator reading a label.",
+    "cues": [
+      {
+        "at": 0,
+        "target": "presence",
+        "do": "state",
+        "state": "think"
+      },
+      {
+        "at": 500,
+        "target": "sound",
+        "do": "play",
+        "name": "tick"
+      },
+      {
+        "at": 900,
+        "target": "presence",
+        "do": "state",
+        "state": "talk"
+      },
+      {
+        "at": 2600,
+        "target": "presence",
+        "do": "state",
+        "state": "idle"
+      }
+    ]
+  }
+}

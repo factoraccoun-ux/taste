@@ -1,0 +1,8 @@
+{
+  "stopAfterMs": 1100,
+  "skipMs": 700,
+  "momentSpeed": 1,
+  "stageTop": 0.5,
+  "lightShift": 1,
+  "snapSmooth": true
+}

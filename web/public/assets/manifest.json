@@ -1,0 +1,17 @@
+{
+  "_doc": "Every image, sound, voice line, model and character loads by name from here. Drop a finished file at `path` and it replaces the stand-in on next load. Checks reject bad files (run `npm run check-assets`). See docs/ART_NEEDED.md for prompts.",
+  "slots": [
+    { "name": "sfx_tick", "kind": "sound", "path": "assets/sound/tick.ogg", "standIn": "synth:tick", "format": ["ogg", "mp3", "wav"], "maxBytes": 60000, "maxSeconds": 0.4, "note": "felt tick on snap" },
+    { "name": "sfx_knock", "kind": "sound", "path": "assets/sound/knock.ogg", "standIn": "synth:knock", "format": ["ogg", "mp3", "wav"], "maxBytes": 120000, "maxSeconds": 1.2, "note": "low wooden knock when an item crosses the line" },
+    { "name": "sfx_swell", "kind": "sound", "path": "assets/sound/swell.ogg", "standIn": "synth:swell", "format": ["ogg", "mp3", "wav"], "maxBytes": 250000, "maxSeconds": 3.5, "note": "warm swell for the signature moment" },
+    { "name": "music_gallery", "kind": "sound", "path": "assets/sound/gallery_loop.ogg", "standIn": "synth:pad", "format": ["ogg", "mp3"], "maxBytes": 2500000, "maxSeconds": 180, "note": "sparse ambient loop, two stems later (calm/tension)" },
+    { "name": "voice_first_1", "kind": "voice", "path": "assets/voice/first_1.ogg", "standIn": "caption", "format": ["ogg", "mp3", "wav"], "maxBytes": 200000, "maxSeconds": 4, "line": "Scroll. Stop when something stops you." },
+    { "name": "voice_drop_1", "kind": "voice", "path": "assets/voice/drop_1.ogg", "standIn": "caption", "format": ["ogg", "mp3", "wav"], "maxBytes": 200000, "maxSeconds": 4, "line": "This one crossed the line. It will be made." },
+    { "name": "voice_end_1", "kind": "voice", "path": "assets/voice/end_1.ogg", "standIn": "caption", "format": ["ogg", "mp3", "wav"], "maxBytes": 200000, "maxSeconds": 4, "line": "That's the room for tonight." },
+    { "name": "character_guide", "kind": "character", "path": "assets/character/guide.webp", "standIn": "presence:light", "format": ["webp", "png"], "width": 4096, "height": 512, "maxBytes": 1500000, "note": "optional guide character: 8 columns (idle, listen, think, talk-a, talk-b, react, blink, look), 512 px cells" },
+    { "name": "share_paper", "kind": "image", "path": "assets/img/share_paper.webp", "standIn": "css:paper", "format": ["webp", "png", "jpg"], "width": 1080, "height": 1350, "maxBytes": 400000, "note": "paper texture behind the share card" },
+    { "name": "app_icon", "kind": "image", "path": "assets/img/icon-512.png", "standIn": "svg:wordmark", "format": ["png"], "width": 512, "height": 512, "maxBytes": 200000, "note": "home-screen icon" },
+    { "name": "studio_env", "kind": "model", "path": "assets/env/gallery.hdr", "standIn": "gl:none", "format": ["hdr"], "maxBytes": 4000000, "note": "environment map for live 3D on item pages" },
+    { "name": "apparel_on_body", "kind": "service", "path": "", "standIn": "slot:empty", "format": [], "maxBytes": 0, "note": "clothes on a body: future image service (TASTE_IMAGE_SERVICE_URL); never faked" }
+  ]
+}
