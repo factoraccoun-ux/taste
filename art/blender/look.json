@@ -1,0 +1,77 @@
+{
+ "_doc": "Shared look for every render. Designers edit this, not code. Angles in degrees, sizes/distances in multiples of the object's largest dimension S, power scales with S^2. Key is a soft spot (gallery track light) onto a sweep that fades to darkness.",
+ "frame": {
+  "w": 1080,
+  "h": 1350,
+  "fill_height": 0.6,
+  "fill_width": 0.74,
+  "object_centre_from_top": 0.6
+ },
+ "camera": {
+  "elevation": 11,
+  "dof_fstop_scale": 1.0
+ },
+ "key": {
+  "type": "SPOT",
+  "azimuth": -45,
+  "elevation": 60,
+  "size": 0.8,
+  "distance": 5,
+  "power": 2200,
+  "cone": 40,
+  "blend": 1.0,
+  "temperature": 4600
+ },
+ "fill": {
+  "azimuth": 35,
+  "elevation": 18,
+  "size": 5.0,
+  "distance": 5.0,
+  "power": 14,
+  "temperature": 6500
+ },
+ "rim": {
+  "azimuth": 160,
+  "elevation": 30,
+  "size": 1.6,
+  "distance": 3.2,
+  "power": 120,
+  "temperature": 5200
+ },
+ "top": {
+  "power": 18
+ },
+ "world": {
+  "strength": 0.03,
+  "colour": [
+   0.018,
+   0.016,
+   0.014
+  ]
+ },
+ "surface": {
+  "roughness": 0.82,
+  "variation": 0.05,
+  "width": 60.0,
+  "specular": 0.18,
+  "falloff_start": 0.6,
+  "falloff_end": 4.0,
+  "falloff_y_squash": 0.7,
+  "falloff_z_stretch": 3.5,
+  "sweep_back": 1.4,
+  "sweep_radius": 1.6
+ },
+ "render": {
+  "samples": 64,
+  "adaptive_threshold": 0.02,
+  "glossy_bounces": 4,
+  "transmission_bounces": 8,
+  "look": "AgX - Medium High Contrast",
+  "exposure": -0.3
+ },
+ "turn": {
+  "degrees": 14,
+  "key_shift": 9,
+  "warm_shift": -250
+ }
+}

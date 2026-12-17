@@ -24,7 +24,7 @@ The approved plan is `TASTE.md` (identical copy in `docs/HANDOFF.md`). Treat it 
 | Path | What |
 |---|---|
 | `engine/` | Python design engine: product genomes, studios, taste rules, breeding, checker, brand-likeness check |
-| `art/blender/` | Blender scripts. `stage.py` (gallery, light, lens, materials), `types/<type>.py` one builder per product |
+| `art/blender/` | Blender scripts. `stage.py` (gallery, light, lens, materials), `products/<type>.py` one builder per product |
 | `art/out/` | Rendered collection (git-tracked webp only) |
 | `server/` | Python API: breed + live render queue, AI writer module (mock by default) |
 | `web/` | Vite + TypeScript feed app (phone first) |
