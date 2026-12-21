@@ -1,0 +1,540 @@
+{
+ "generatedBy": "sim/run.ts",
+ "catalogue": {
+  "source": "synthetic (sim/catalogue.ts)",
+  "synthetic": true,
+  "items": 1512
+ },
+ "seeds": 24,
+ "randomPersonasPerSeed": 4,
+ "steps": 200,
+ "personas": [
+  {
+   "id": "heavy_soft",
+   "label": "Heavy things that look soft",
+   "linear": {
+    "weight": 1.6,
+    "softness": 1.6,
+    "vivid": -0.6,
+    "ornament": -0.5
+   },
+   "types": {
+    "chair": 0.3,
+    "mug": 0.3
+   },
+   "idio": 0.15
+  },
+  {
+   "id": "night_jeweller",
+   "label": "Dark, glossy, precious",
+   "linear": {
+    "precious": 1.8,
+    "shine": 1.2,
+    "light": -1.2
+   },
+   "types": {
+    "ring": 0.4,
+    "watch": 0.4,
+    "sneaker": -0.4,
+    "cap": -0.4
+   },
+   "materials": {
+    "gold": 0.3
+   },
+   "idio": 0.15
+  },
+  {
+   "id": "workshop",
+   "label": "Old, handmade, warm, muted",
+   "linear": {
+    "organic": 1.8,
+    "era": -1.2,
+    "warmth": 1
+   },
+   "ideal": {
+    "vivid": [
+     0.15,
+     1
+    ]
+   },
+   "types": {
+    "mug": 0.3,
+    "chair": 0.2
+   },
+   "idio": 0.15
+  },
+  {
+   "id": "instrument",
+   "label": "Futuristic, machined, sharp, detailed",
+   "linear": {
+    "era": 1.6,
+    "organic": -1.6,
+    "softness": -0.8,
+    "ornament": 0.6
+   },
+   "types": {
+    "watch": 0.4,
+    "sneaker": 0.3,
+    "cap": 0.2
+   },
+   "idio": 0.15
+  },
+  {
+   "id": "pop",
+   "label": "Loud colour, pale, rounded",
+   "linear": {
+    "vivid": 2,
+    "light": 0.8,
+    "softness": 0.8
+   },
+   "types": {
+    "sunglasses": 0.3,
+    "lamp": 0.3
+   },
+   "idio": 0.15
+  },
+  {
+   "id": "pale_minimal",
+   "label": "Pale, light, plain, neutral warmth",
+   "linear": {
+    "light": 1.4,
+    "weight": -1.4,
+    "ornament": -1.2
+   },
+   "ideal": {
+    "warmth": [
+     0.55,
+     1.5
+    ]
+   },
+   "types": {
+    "lamp": 0.3,
+    "chair": 0.2,
+    "handbag": -0.3
+   },
+   "idio": 0.15
+  },
+  {
+   "id": "brass_warm",
+   "label": "Warm, never loud, stops for brass",
+   "linear": {
+    "warmth": 1.2,
+    "shine": 0.6
+   },
+   "ideal": {
+    "vivid": [
+     0.3,
+     1.2
+    ]
+   },
+   "materials": {
+    "brass": 0.5
+   },
+   "idio": 0.15
+  }
+ ],
+ "summary": [
+  {
+   "ranker": "drift",
+   "runs": 264,
+   "firstLoveMedian": 8,
+   "firstLoveMean": 12.753787878787879,
+   "foundBy25": 0.8712121212121212,
+   "foundBy200": 1,
+   "loveEarly": 0.40113636363636374,
+   "loveLate": 0.1511363636363636,
+   "lovesFound": 65.03787878787878,
+   "lovesAvailable": 76,
+   "zEarly": 1.2301385273471919,
+   "zLate": 1.0829560479578533,
+   "topClusterLast50": 0.13840909090909098,
+   "topTypeLast50": 0.23583333333333334,
+   "distinctClustersLast50": 23.257575757575758,
+   "diversityLast50": 0.7568571788627363,
+   "exploreShare": 0.14151515151515148,
+   "curve": [
+    0.31484848484848493,
+    0.48742424242424265,
+    0.47772727272727306,
+    0.4256060606060602,
+    0.3333333333333329,
+    0.2603030303030299,
+    0.1754545454545452,
+    0.12681818181818158
+   ],
+   "namedLate": {
+    "heavy_soft": 0.15000000000000005,
+    "night_jeweller": 0.19333333333333338,
+    "workshop": 0.16833333333333342,
+    "instrument": 0.11750000000000003,
+    "pop": 0.04416666666666667,
+    "pale_minimal": 0.13500000000000004,
+    "brass_warm": 0.18583333333333332
+   },
+   "personaCentroidDistance": 0.6928892508623816,
+   "crossPersonaOverlap": 0.024604489417699254,
+   "samePersonaOverlap": 0.275921046701786,
+   "profileRight": 0.7349081364829396,
+   "profileWrong": 0,
+   "profileUnsupported": 0.2650918635170604,
+   "profileClaims": 2.8863636363636362
+  },
+  {
+   "ranker": "bandit",
+   "runs": 264,
+   "firstLoveMedian": 11,
+   "firstLoveMean": 14.159090909090908,
+   "foundBy25": 0.8598484848484849,
+   "foundBy200": 1,
+   "loveEarly": 0.16984848484848472,
+   "loveLate": 0.19598484848484843,
+   "lovesFound": 44.40530303030303,
+   "lovesAvailable": 76,
+   "zEarly": 0.6546831696973988,
+   "zLate": 0.8665694438123462,
+   "topClusterLast50": 0.12053030303030317,
+   "topTypeLast50": 0.2588636363636363,
+   "distinctClustersLast50": 30.386363636363637,
+   "diversityLast50": 0.9028681835720257,
+   "exploreShare": 0.14532196969696964,
+   "curve": [
+    0.12151515151515122,
+    0.21818181818181787,
+    0.27984848484848446,
+    0.2649999999999997,
+    0.2528787878787876,
+    0.2468181818181817,
+    0.212121212121212,
+    0.17984848484848445
+   ],
+   "namedLate": {
+    "heavy_soft": 0.18083333333333332,
+    "night_jeweller": 0.2058333333333333,
+    "workshop": 0.17916666666666667,
+    "instrument": 0.19250000000000003,
+    "pop": 0.28250000000000003,
+    "pale_minimal": 0.225,
+    "brass_warm": 0.09583333333333334
+   },
+   "personaCentroidDistance": 0.5210093718674642,
+   "crossPersonaOverlap": 0.028818710049962178,
+   "samePersonaOverlap": 0.10389186033435514,
+   "profileRight": 0.7699594046008119,
+   "profileWrong": 0.0013531799729364006,
+   "profileUnsupported": 0.22868741542625168,
+   "profileClaims": 2.7992424242424243
+  },
+  {
+   "ranker": "breed",
+   "runs": 264,
+   "firstLoveMedian": 15,
+   "firstLoveMean": 25.37878787878788,
+   "foundBy25": 0.6590909090909091,
+   "foundBy200": 1,
+   "loveEarly": 0.17446969696969702,
+   "loveLate": 0.2099242424242424,
+   "lovesFound": 46.84090909090909,
+   "lovesAvailable": 76,
+   "zEarly": 0.7761451230700462,
+   "zLate": 1.0308491524482613,
+   "topClusterLast50": 0.19128787878787848,
+   "topTypeLast50": 0.2945454545454544,
+   "distinctClustersLast50": 20.416666666666668,
+   "diversityLast50": 0.7213641517331598,
+   "exploreShare": 0.14111742424242416,
+   "curve": [
+    0.13469696969696948,
+    0.214242424242424,
+    0.2637878787878787,
+    0.2813636363636362,
+    0.2965151515151514,
+    0.2631818181818178,
+    0.2274242424242421,
+    0.1924242424242421
+   ],
+   "namedLate": {
+    "heavy_soft": 0.17000000000000004,
+    "night_jeweller": 0.17000000000000004,
+    "workshop": 0.20166666666666663,
+    "instrument": 0.2750000000000001,
+    "pop": 0.3308333333333333,
+    "pale_minimal": 0.2933333333333334,
+    "brass_warm": 0.13583333333333336
+   },
+   "personaCentroidDistance": 0.6885372274688863,
+   "crossPersonaOverlap": 0.02192414990670397,
+   "samePersonaOverlap": 0.15498210493217512,
+   "profileRight": 0.7587168758716876,
+   "profileWrong": 0.001394700139470014,
+   "profileUnsupported": 0.2398884239888424,
+   "profileClaims": 2.715909090909091
+  },
+  {
+   "ranker": "random",
+   "runs": 264,
+   "firstLoveMedian": 16,
+   "firstLoveMean": 21.223484848484848,
+   "foundBy25": 0.6818181818181818,
+   "foundBy200": 1,
+   "loveEarly": 0.049318181818181685,
+   "loveLate": 0.04696969696969685,
+   "lovesFound": 9.893939393939394,
+   "lovesAvailable": 76,
+   "zEarly": -0.0017960586842424436,
+   "zLate": 0.004020778392000886,
+   "topClusterLast50": 0.05310606060606056,
+   "topTypeLast50": 0.1840909090909088,
+   "distinctClustersLast50": 41.47727272727273,
+   "diversityLast50": 0.9876919442080607,
+   "exploreShare": 1,
+   "curve": [
+    0.044090909090909014,
+    0.05454545454545438,
+    0.05181818181818169,
+    0.04863636363636352,
+    0.052878787878787706,
+    0.04984848484848471,
+    0.04606060606060595,
+    0.04787878787878774
+   ],
+   "namedLate": {
+    "heavy_soft": 0.04583333333333336,
+    "night_jeweller": 0.05000000000000001,
+    "workshop": 0.04250000000000001,
+    "instrument": 0.048333333333333346,
+    "pop": 0.05166666666666669,
+    "pale_minimal": 0.055833333333333346,
+    "brass_warm": 0.043333333333333335
+   },
+   "personaCentroidDistance": 0.021429334356802908,
+   "crossPersonaOverlap": 0.03492013675810987,
+   "samePersonaOverlap": 0.034398600938633166,
+   "profileRight": 0.7697201017811705,
+   "profileWrong": 0,
+   "profileUnsupported": 0.23027989821882952,
+   "profileClaims": 2.977272727272727
+  }
+ ],
+ "examples": [
+  {
+   "ranker": "drift",
+   "persona": "heavy_soft",
+   "profile": [
+    "You like heavy things that look soft.",
+    "You like the mark of a hand.",
+    "Chairs hold you longest.",
+    "You stop for oak and glazed stoneware.",
+    "You keep stopping at Halde."
+   ]
+  },
+  {
+   "ranker": "bandit",
+   "persona": "heavy_soft",
+   "profile": [
+    "You like heavy things that look soft.",
+    "Plain, with nothing added.",
+    "Mugs hold you longest.",
+    "You stop for porcelain and felt.",
+    "You keep stopping at Halde."
+   ]
+  },
+  {
+   "ranker": "breed",
+   "persona": "heavy_soft",
+   "profile": [
+    "You like heavy things that look soft.",
+    "Plain, everyday, honest things.",
+    "Mugs and chairs hold you longest.",
+    "You stop for oak and pale ash.",
+    "You keep stopping at Halde."
+   ]
+  },
+  {
+   "ranker": "drift",
+   "persona": "night_jeweller",
+   "profile": [
+    "You stop for precious things.",
+    "Dark things that catch the light.",
+    "Rings hold you longest.",
+    "You stop for gold."
+   ]
+  },
+  {
+   "ranker": "bandit",
+   "persona": "night_jeweller",
+   "profile": [
+    "You stop for precious things.",
+    "Rings hold you longest.",
+    "You stop for gold and smoked glass.",
+    "You keep stopping at Ferro Nero."
+   ]
+  },
+  {
+   "ranker": "breed",
+   "persona": "night_jeweller",
+   "profile": [
+    "Fine detail on precious things.",
+    "Dark things that catch the light.",
+    "Rings and watches hold you longest.",
+    "You stop for linen and silver.",
+    "You keep stopping at Nocturne."
+   ]
+  },
+  {
+   "ranker": "drift",
+   "persona": "workshop",
+   "profile": [
+    "Old things with the mark of a hand.",
+    "Warm colours, never loud.",
+    "(Early guesses, so far:)",
+    "(You like a sharp edge.)"
+   ]
+  },
+  {
+   "ranker": "bandit",
+   "persona": "workshop",
+   "profile": [
+    "Old things with the mark of a hand.",
+    "Warm colours, never loud.",
+    "Mugs hold you longest.",
+    "You stop for copper and raw clay.",
+    "You keep stopping at Kiln & Moss."
+   ]
+  },
+  {
+   "ranker": "breed",
+   "persona": "workshop",
+   "profile": [
+    "Old things with the mark of a hand.",
+    "Warm colours, mostly.",
+    "Mugs hold you longest."
+   ]
+  },
+  {
+   "ranker": "drift",
+   "persona": "instrument",
+   "profile": [
+    "Machined and new. Instruments, not ornaments.",
+    "Watches hold you longest.",
+    "You stop for nylon."
+   ]
+  },
+  {
+   "ranker": "bandit",
+   "persona": "instrument",
+   "profile": [
+    "Machined and new. Instruments, not ornaments.",
+    "You like a sharp edge.",
+    "Sneakers and watches hold you longest.",
+    "You stop for gunmetal and mesh.",
+    "You keep stopping at Signal Works."
+   ]
+  },
+  {
+   "ranker": "breed",
+   "persona": "instrument",
+   "profile": [
+    "Machined and new. Instruments, not ornaments.",
+    "You like dark things.",
+    "Sneakers and caps hold you longest.",
+    "You stop for nylon and aluminium.",
+    "You keep stopping at Signal Works."
+   ]
+  },
+  {
+   "ranker": "drift",
+   "persona": "pop",
+   "profile": [
+    "One bright colour on a lot of cream.",
+    "Light things with soft edges.",
+    "Chairs, not so much.",
+    "You stop for enamel.",
+    "You keep stopping at Sunday Pop."
+   ]
+  },
+  {
+   "ranker": "bandit",
+   "persona": "pop",
+   "profile": [
+    "One bright colour on a lot of cream.",
+    "Mugs, not so much.",
+    "You stop for corduroy and enamel.",
+    "You keep stopping at Sunday Pop."
+   ]
+  },
+  {
+   "ranker": "breed",
+   "persona": "pop",
+   "profile": [
+    "One bright colour on a lot of cream.",
+    "Plain, everyday, honest things.",
+    "Mugs and sneakers hold you longest.",
+    "You stop for brass and corduroy.",
+    "You keep stopping at Sunday Pop."
+   ]
+  },
+  {
+   "ranker": "drift",
+   "persona": "pale_minimal",
+   "profile": [
+    "Light and pale, almost nothing there.",
+    "Plain, everyday, honest things.",
+    "Sunglasses and caps hold you longest.",
+    "You stop for paper and opal glass.",
+    "You keep stopping at Paper Moon."
+   ]
+  },
+  {
+   "ranker": "bandit",
+   "persona": "pale_minimal",
+   "profile": [
+    "Light and pale, almost nothing there.",
+    "Plain, everyday, honest things.",
+    "Mugs hold you longest.",
+    "You stop for porcelain and opal glass.",
+    "You keep stopping at Paper Moon."
+   ]
+  },
+  {
+   "ranker": "breed",
+   "persona": "pale_minimal",
+   "profile": [
+    "Light and pale, almost nothing there.",
+    "Plain, with nothing added.",
+    "Rings hold you longest.",
+    "You stop for pale ash and gold.",
+    "You keep stopping at Sunday Pop."
+   ]
+  },
+  {
+   "ranker": "drift",
+   "persona": "brass_warm",
+   "profile": [
+    "Warm colours, mostly.",
+    "You like a surface that catches the light.",
+    "Caps, not so much.",
+    "You stop for brass and tortoiseshell."
+   ]
+  },
+  {
+   "ranker": "bandit",
+   "persona": "brass_warm",
+   "profile": [
+    "You like a sharp edge.",
+    "You like detail you only find on the second look.",
+    "Sunglasses hold you longest.",
+    "You stop for brass and marble.",
+    "You keep stopping at Ferro Nero."
+   ]
+  },
+  {
+   "ranker": "breed",
+   "persona": "brass_warm",
+   "profile": [
+    "You like a surface that catches the light.",
+    "Lamps, not so much.",
+    "You stop for brass and leather."
+   ]
+  }
+ ]
+}
