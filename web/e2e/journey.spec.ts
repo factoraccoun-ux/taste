@@ -47,6 +47,7 @@ test('scroll 200 items, build a profile, reach the drop', async ({ page }) => {
   await expect(page.locator('.profile h1')).not.toHaveText(/Still learning/)
   const sentences = await page.locator('.sentence p').allTextContents()
   expect(sentences.length).toBeGreaterThanOrEqual(3)
+  await page.waitForTimeout(800) // let the page fade finish before the evidence shot
   await page.screenshot({ path: 'test-results/profile.png' })
 
   await page.goto('/#/drop')

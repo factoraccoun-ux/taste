@@ -126,6 +126,8 @@ async function boot(): Promise<void> {
   const back = () => (history.length > 1 ? history.back() : (location.hash = '#/'))
   const route = async () => {
     app.querySelectorAll('.page').forEach((p) => p.remove())
+    captions.innerHTML = ''
+    hint.classList.remove('on')
     const h = location.hash.replace(/^#/, '') || '/'
     const [, a, b] = h.split('/')
     if (!a) {
