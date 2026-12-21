@@ -7,9 +7,9 @@ Taste is an endless feed of things that don't exist. You scroll; it notices what
 | Part | State |
 |---|---|
 | Design engine (genomes, 12 studios, taste rules, breeding, checker) | Works. `engine/` |
-| Blender rendering (gallery sweep, spot key, real lens, DOF) | Works on CPU. Mugs done; lamps, chairs, sunglasses, rings, watches in progress |
+| Blender rendering (gallery sweep, spot key, real lens, DOF) | Works on CPU for six types: mug, lamp, chair, sunglasses, ring, watch. Watches still hover and some dials read blank; a few chairs are lopsided. Handbag, cap, sneaker not built |
 | Feed (phone first, snap, signals, signature moment) | Works with what's rendered so far |
-| Taste model (three approaches compared) | In progress |
+| Taste model (three approaches compared) | Works; see docs/SIMULATION.md. Default: breed |
 | Profile in plain words, corrections, history, share card, data export/reset | Works (local only) |
 | Drop page, item pages | Works. **Ordering is a mock.** |
 | "People who stopped here" numbers | **Simulated people**, labelled on screen |
@@ -67,9 +67,11 @@ cd web && npm test && npm run e2e
 
 ## Decisions waiting for Sam
 
+0. **Brand review queue** — 13 designs are held in `art/brand_review.json` until a person clears them (docs/BRAND_CHECK.md).
+
 Each has a stand-in choice already in place (details in `docs/DECISIONS.md`).
 
-1. **Which product to make first** — stand-in: see `docs/business/MANUFACTURING.md`.
+1. **Which product to make first** — stand-in: the ring (small minimum orders, no tooling; see `docs/business/MANUFACTURING.md`).
 2. **Name** — "Taste" kept as the working name.
 3. **Whether the taste model runs on the phone or the server** — stand-in: on the phone (privacy, honest data controls).
 4. **The drop's day and time** — stand-in: Sunday 19:00 local.
