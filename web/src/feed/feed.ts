@@ -140,6 +140,7 @@ export class Feed {
     el.style.setProperty('--slide-top', item.edge?.top ?? '#000')
     el.style.setProperty('--slide-bottom', item.edge?.bottom ?? '#0e0d0c')
     el.style.setProperty('--stage-top', `${tuning.stageTop * 100}%`)
+    el.style.setProperty('--img', `url("${src(item.img.s)}")`)
     const stage = document.createElement('button')
     stage.className = 'stage'
     stage.setAttribute('aria-label', `Open ${item.name}`)

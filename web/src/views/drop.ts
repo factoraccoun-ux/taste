@@ -3,7 +3,7 @@
  * are announced together on Sunday evening. Ordering is a mock, clearly marked.
  */
 import { loadCatalogue, src, type CatItem } from '../catalogue'
-import { crossed, hash, lineFor, SIMULATED_LABEL, wantCount } from '../crowd'
+import { crossed, hash, lineFor, wantCount } from '../crowd'
 import { esc } from '../feed/feed'
 
 export const DROP_DAY = 0 // Sunday
@@ -58,14 +58,14 @@ export async function renderDrop(root: HTMLElement, back: () => void, onReveal: 
       <p class="label">The drop · week ${weekIndex() % 52 + 1}</p>
       <h1 style="margin-top:12px">${items.length} things<br>crossed the line.</h1>
       <p class="body">When enough people want the same imaginary thing, it gets made. These passed their line this week. The next drop opens ${nd.toLocaleDateString('en-GB', { weekday: 'long' })} at ${DROP_HOUR}:00, in ${until(nd)}.</p>
-      <p class="label" style="margin-top:10px">${SIMULATED_LABEL} · ordering is a mock</p>
+      <p class="label" style="margin-top:10px">Simulated people · mock ordering</p>
       <div style="margin-top:26px;display:grid;gap:44px">
       ${items
-        .map((it) => {
+        .map((it, n) => {
           const w = wantCount(it)
           const l = lineFor(it)
           return `<a href="#/item/${it.id}" class="dropitem" style="display:block" aria-label="${esc(it.name)}, ${w} of ${l}">
-            <img src="${src(it.img.s)}" alt="" style="width:100%;display:block;aspect-ratio:4/5;object-fit:cover" loading="lazy">
+            <div style="position:relative;margin:0 -22px"><img src="${src(it.img.l)}" alt="" style="width:100%;display:block;aspect-ratio:4/5;object-fit:cover" loading="lazy"><span style="position:absolute;left:22px;bottom:14px;font-family:var(--serif);font-size:64px;line-height:1;color:rgba(237,231,221,.9)">${n + 1}<span style="font-size:22px;color:rgba(237,231,221,.5)"> / ${items.length}</span></span></div>
             <div style="display:flex;justify-content:space-between;align-items:baseline;margin-top:12px;gap:12px">
               <span style="font-family:var(--serif);font-size:28px;line-height:1">${esc(it.name)}</span>
               <span class="label" style="color:var(--brass);white-space:nowrap">${w.toLocaleString('en-GB')} / ${l.toLocaleString('en-GB')}</span>

@@ -18,7 +18,6 @@ export async function renderItem(root: HTMLElement, id: string, back: () => void
   const reserved = store.get().reserved.includes(item.id)
   const want = wantCount(item) + (reserved ? 1 : 0)
   const line = lineFor(item)
-  const pct = Math.min(100, (want / line) * 100)
   const parents = item.parents.map((p) => byId(p)).filter(Boolean) as CatItem[]
   const siblings = all.filter((x) => x.studio === item.studio && x.id !== item.id).slice(0, 8)
   page.innerHTML = `
@@ -33,12 +32,13 @@ export async function renderItem(root: HTMLElement, id: string, back: () => void
       <p class="lede">A ${esc(item.describe)} ${esc(item.typeLabel.toLowerCase())} in ${esc(item.label)}.</p>
 
       <h2>The line</h2>
-      <p class="body"><span style="color:var(--ink)">${want.toLocaleString('en-GB')} of ${line.toLocaleString('en-GB')}</span> reservations needed before a maker would produce it. ${stoppedCount(item).toLocaleString('en-GB')} stopped here.</p>
-      <div class="meter" role="img" aria-label="${Math.round(pct)} percent of the line"><i style="width:${pct}%"></i><b style="left:100%"></b></div>
+      <p class="lede">${want >= line ? `${want.toLocaleString('en-GB')} reserved. The line was ${line.toLocaleString('en-GB')}.` : `${want.toLocaleString('en-GB')} reserved. ${(line - want).toLocaleString('en-GB')} more and it gets made.`}</p>
+      <p class="body">${stoppedCount(item).toLocaleString('en-GB')} stopped here. A maker needs ${line.toLocaleString('en-GB')} reservations to produce a first run.</p>
+      <div class="meter" role="img" aria-label="${want} reserved, line at ${line}"><i style="width:${Math.min(100, (want / Math.max(want, line)) * 100)}%"></i><b style="left:${(line / Math.max(want, line)) * 100}%"></b></div>
       <p class="label">${SIMULATED_LABEL}</p>
       ${crossed(item) ? `<p class="lede" style="color:var(--brass)">Crossed the line. In this week's drop.</p>` : ''}
-      <button class="action" data-reserve ${reserved ? 'aria-pressed="true"' : ''}>${reserved ? 'Your name is down' : 'Put my name down'}<span class="mock">MOCK</span></button>
-      <p class="body">Mock ordering: nothing is charged, nothing is made. In the real thing you'd pay only if it crosses the line.</p>
+      <button class="action" data-reserve style="width:100%;justify-content:center;padding:19px" ${reserved ? 'aria-pressed="true"' : ''}>${reserved ? 'Your name is down' : 'Put my name down'}<span class="sr"> (mock)</span></button>
+      <p class="label" style="margin-top:10px">Mock · nothing is charged or made · you'd pay only if it crosses the line</p>
 
       <h2>Studio</h2>
       <p class="lede" style="font-style:italic">“${esc(item.pov)}”</p>
@@ -62,7 +62,7 @@ export async function renderItem(root: HTMLElement, id: string, back: () => void
     store.update((s) => {
       if (!s.reserved.includes(item.id)) s.reserved.push(item.id)
     })
-    ;(e.currentTarget as HTMLButtonElement).innerHTML = 'Your name is down<span class="mock">MOCK</span>'
+    ;(e.currentTarget as HTMLButtonElement).innerHTML = 'Your name is down<span class="sr"> (mock)</span>'
   })
   if (item.img.t && item.img.frames) turnable(page.querySelector('.hero canvas') as HTMLCanvasElement, src(item.img.t), item.img.frames)
 }
