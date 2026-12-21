@@ -9,11 +9,13 @@
     "preview": "vite preview --host --port 4173",
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
-    "e2e": "playwright test --trace off"
+    "e2e": "playwright test --trace off",
+    "sim": "tsx ../sim/run.ts"
   },
   "devDependencies": {
     "@playwright/test": "1.63.0",
     "@types/node": "^22.20.8",
+    "tsx": "^4.23.16",
     "typescript": "^5.6.3",
     "vite": "^6.0.0",
     "vitest": "^2.1.8"
