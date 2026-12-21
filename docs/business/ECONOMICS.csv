@@ -1,0 +1,37 @@
+item,value,unit,source_or_guess,note
+--- COSTS PER ACTIVE USER PER MONTH ---,,,,
+sessions_per_active_user,12,sessions/month,guess,"An 'active user' opens it about 3 times a week; the session ends naturally at ~40 items"
+items_viewed_per_session,40,items,guess,"Matches the natural end of a session in the app (docs/START_HERE.md stand-in)"
+image_bytes_per_item,0.25,MB,guess,"One feed-size webp still plus prefetch; turns only for the best 40"
+image_egress_per_user,120,MB/month,guess,"= 12 x 40 x 0.25"
+egress_price_cloudflare_r2,0,USD/GB,sourced https://developers.cloudflare.com/r2/pricing/,"R2 egress is free"
+storage_price_cloudflare_r2,0.015,USD/GB-month,sourced https://developers.cloudflare.com/r2/pricing/,"Standard storage after the free 10 GB; the collection is shared, so per-user share is ~0"
+read_ops_price_r2,0.36,USD/million reads,sourced https://developers.cloudflare.com/r2/pricing/,"Class B; 480 reads/user/month = ~0.0002 USD"
+bred_renders_per_user,20,renders/month,guess,"New designs bred from what you lingered on; most are shared with similar users, so this is high"
+cpu_seconds_per_render,40,s on 8 vCPU,guess,"Feed-size Cycles still at low samples; not measured on server hardware"
+compute_price_c7i_2xlarge,0.357,USD/hour,sourced https://instances.vantage.sh/aws/ec2/c7i.2xlarge,"On-demand us-east-1, 8 vCPU, third-party price tracker"
+render_cost_per_user,0.079,USD/month,guess,"= 20 x 40/3600 x 0.357; spot instances (~0.12/h, same source) would cut this by ~2/3"
+api_server_share,0.01,USD/month,guess,"Small stateless API; taste model runs on the phone"
+ai_curator_note,0,USD/month,guess,"Mock by default; a live model call would add cost — price not checked here"
+total_cost_per_active_user,0.09,USD/month,guess,"Sum of the above; dominated by live rendering"
+--- EARNINGS PER ACTIVE USER PER MONTH (first item: ring) ---,,,,
+reservations_per_active_user,0.1,reservations/month,guess,"Unknown; the one-week test (TEST_PLAN.md) exists to measure this"
+reservation_to_paid_order,0.4,ratio,guess,"Share of reservations that become paid orders when real money is asked"
+orders_per_active_user,0.04,orders/month,guess,"= 0.1 x 0.4"
+ring_retail_price,95,USD,guess,"Not researched against competitors' prices"
+silver_spot_price,42.14,USD/troy oz,sourced https://fortune.com/article/current-price-of-silver-12-16-2026/,"16 Dec 2026 morning quote"
+ring_metal_cost,7.6,USD,guess,"Calculation: 6 g sterling = 5.55 g fine silver = 0.178 oz x 42.14; ring weight is a guess"
+ring_casting_labour,3.5,USD,sourced https://orchid.ganoksin.com/t/casting-service-recommendations/18053,"$2-5 per item, one shop, forum post of unknown date"
+ring_finish_plate,12,USD,guess,"Polishing + plating"
+ring_packaging,3,USD,guess,
+ring_shipping_to_customer,5,USD,guess,"Small padded mailer, domestic"
+ring_cad_wax_one_off,350,USD per design,sourced https://makersrow.com/?p=51756,"Ross Metals CAD from $150-250 + 3D wax from $100; spread over the 50-piece line = 7 USD/ring"
+ring_cad_wax_per_unit,7,USD,guess,"= 350 / 50"
+card_fee_percent,2.9,%,sourced https://stripe.com/pricing,"US online card"
+card_fee_fixed,0.30,USD,sourced https://stripe.com/pricing,
+card_fee_on_ring,3.06,USD,guess,"Calculation: 95 x 2.9% + 0.30"
+ring_contribution_per_order,53.84,USD,guess,"= 95 - 7.6 - 3.5 - 12 - 3 - 5 - 7 - 3.06"
+earnings_per_active_user,2.15,USD/month,guess,"= 0.04 x 53.84"
+net_per_active_user,2.06,USD/month,guess,"= earnings - costs. Almost all of it rests on two unmeasured guesses: reservations per user and reservation-to-paid"
+--- COMPARISON ---,,,,
+kickstarter_platform_fee,5,% of funds,sourced https://help.kickstarter.com/hc/en-us/articles/115005028634-What-are-the-fees,"Plus ~3-5% processing; what Taste avoids by running its own line"

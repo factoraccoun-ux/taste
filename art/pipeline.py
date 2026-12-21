@@ -174,7 +174,7 @@ def load_designs(ddir: Path) -> dict[str, dict]:
     out: dict[str, dict] = {}
     for f in sorted(ddir.glob("*.json")):
         data = json.loads(f.read_text())
-        for d in data.get("accepted", data if isinstance(data, list) else []):
+        for d in (data if isinstance(data, list) else data.get("accepted", [])):
             out[d["id"]] = d
     return out
 

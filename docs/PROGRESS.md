@@ -20,10 +20,10 @@ Read this first after any restart. Newest log entries at the top.
 | Builders | mug done (lead); lamp, chair, sunglasses, ring, watch written by subagents that stopped at a rate limit mid-iteration | Draft renders look good. Known defects: lamps not lit (no shade glow), watches hover a few mm and dials read blank, ring setting sometimes odd, lamp cord floats. Handbag, cap, sneaker not started |
 | Launch collection | rendering | 462 selected at 540×675 / 16 spp. Sizes 540×675 and 270×338 (decision 12) |
 | Feed web app | done, needs collection | feed, signals, stop moment, relight, item, profile, drop, end slide |
-| Taste model + simulation | subagent stopped mid-way | `web/src/taste/` (3 rankers, profile writer) + `sim/`. 2 ranker unit tests failing; `docs/SIMULATION.md` not yet produced |
+| Taste model + simulation | done on synthetic catalogue | docs/SIMULATION.md, preview/sim_compare.svg. 2 ranker unit tests fail honestly (bandit/breed lean too slowly in that scenario). Re-run sim on real catalogue when collection is done |
 | Direction / character / sound / manifest / tuning / quality | done (first version) | |
 | Server (breed + live render + AI mock) | done | `server/app.py`; not yet demoed from a browser session |
-| Brand-likeness checker | todo | |
+| Brand-likeness checker | done | 13/462 held for review (docs/BRAND_CHECK.md) |
 | Business docs | todo | |
 | Quality loop / fake test / e2e 200 | todo | capture script `web/scripts/capture.cjs`; e2e `web/e2e/journey.spec.ts` |
 | Improvement passes | not started | |
