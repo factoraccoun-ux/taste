@@ -1,0 +1,691 @@
+{
+ "accepted": [
+  {
+   "id": "chair-b3931510",
+   "type": "chair",
+   "studio": "verdigris",
+   "seed": 3931510,
+   "generation": 1,
+   "parents": [
+    "chair-2100026"
+   ],
+   "params": {
+    "archetype": "armchair",
+    "seat_height": 47.3719,
+    "seat_width": 66.0998,
+    "seat_depth": 61.5797,
+    "back_height": 36.0,
+    "back_angle": 12.1578,
+    "back_shape": "wrap",
+    "roundness": 0.5768,
+    "leg_style": "tapered",
+    "leg_count": 4,
+    "leg_thick": 3.8334,
+    "stretchers": false,
+    "arms": "none",
+    "upholstery": "full",
+    "cushion": 14.6346,
+    "softness": 0.4738,
+    "piping": "self",
+    "tufting": "none",
+    "cover": "suede",
+    "frame": "walnut",
+    "wood": "ash",
+    "cover_color": "olive",
+    "frame_color": "rust",
+    "accent_color": "rust"
+   },
+   "surface": "s_sand",
+   "check": {
+    "ok": true,
+    "score": 0.78,
+    "hard": [],
+    "notes": [
+     "bold: no bold choice, risks being boring"
+    ],
+    "bold": []
+   },
+   "features": {
+    "weight": 0.5613,
+    "softness": 0.7268,
+    "warmth": 0.8323,
+    "vivid": 0.3385,
+    "light": 0.3944,
+    "ornament": 0.25,
+    "shine": 0.1024,
+    "era": 0.2824,
+    "organic": 0.6543,
+    "precious": 0.375
+   },
+   "name": "Field Lounger"
+  },
+  {
+   "id": "ring-b8278879",
+   "type": "ring",
+   "studio": "kiln_moss",
+   "seed": 8278879,
+   "generation": 1,
+   "parents": [
+    "ring-2100024"
+   ],
+   "params": {
+    "archetype": "solitaire",
+    "band_width": 3.0101,
+    "band_thick": 1.6119,
+    "profile": "comfort",
+    "taper": 0.013,
+    "organic": 0.1661,
+    "face": "cushion",
+    "inner_d": 17.6661,
+    "setting": "prong4",
+    "head_height": 0.3464,
+    "cut": "pear",
+    "stone_size": 9.5593,
+    "stone_color": "blush",
+    "pearl": false,
+    "accent_layout": "shoulders",
+    "accents": 8,
+    "finish": "milgrain",
+    "metal": "bronze",
+    "two_tone": false,
+    "metal2": "bronze",
+    "enamel": false,
+    "enamel_color": "rust"
+   },
+   "surface": "s_moss",
+   "check": {
+    "ok": true,
+    "score": 1.0,
+    "hard": [],
+    "notes": [],
+    "bold": [
+     "statement stone"
+    ]
+   },
+   "features": {
+    "weight": 0.4513,
+    "softness": 0.48,
+    "warmth": 0.9523,
+    "vivid": 0.3708,
+    "light": 0.5266,
+    "ornament": 0.54,
+    "shine": 0.55,
+    "era": 0.125,
+    "organic": 0.3632,
+    "precious": 0.543
+   },
+   "name": "Linen Ring"
+  },
+  {
+   "id": "lamp-b2049403",
+   "type": "lamp",
+   "studio": "sunday_pop",
+   "seed": 2049403,
+   "generation": 1,
+   "parents": [
+    "lamp-2100040",
+    "ring-2100024"
+   ],
+   "params": {
+    "shade": "dome",
+    "shade_diameter": 42.0089,
+    "shade_depth": 0.5591,
+    "shade_taper": 0.3242,
+    "height": 55.5447,
+    "base": "block",
+    "base_width": 13.296,
+    "base_mass": 1.0,
+    "stem": "column",
+    "stem_weight": 0.8115,
+    "shade_mat": "glass_opal",
+    "shade_color": "butter",
+    "base_mat": "brass_polished",
+    "base_color": "butter",
+    "metal": "brass_polished",
+    "switch": "pull",
+    "finial": "disc",
+    "trim": "none",
+    "pleats": 0,
+    "fluting": 0.0517,
+    "bulb_kelvin": 2616.0319,
+    "diffuser": false
+   },
+   "surface": "s_chalk",
+   "check": {
+    "ok": true,
+    "score": 1.0,
+    "hard": [],
+    "notes": [],
+    "bold": [
+     "massive column"
+    ]
+   },
+   "features": {
+    "weight": 0.595,
+    "softness": 0.5089,
+    "warmth": 0.8396,
+    "vivid": 0.4767,
+    "light": 0.7965,
+    "ornament": 0.1155,
+    "shine": 0.7289,
+    "era": 0.3675,
+    "organic": 0.1979,
+    "precious": 0.395
+   },
+   "name": "Orchard Light"
+  },
+  {
+   "id": "lamp-b4597585",
+   "type": "lamp",
+   "studio": "sunday_pop",
+   "seed": 4597585,
+   "generation": 1,
+   "parents": [
+    "lamp-2100005"
+   ],
+   "params": {
+    "shade": "dome",
+    "shade_diameter": 28.6015,
+    "shade_depth": 0.3305,
+    "shade_taper": 0.1626,
+    "height": 39.0857,
+    "base": "dome",
+    "base_width": 13.8054,
+    "base_mass": 0.5159,
+    "stem": "rod",
+    "stem_weight": 0.4633,
+    "shade_mat": "enamel",
+    "shade_color": "rust",
+    "base_mat": "enamel",
+    "base_color": "butter",
+    "metal": "brass_polished",
+    "switch": "pull",
+    "finial": "none",
+    "trim": "none",
+    "pleats": 0,
+    "fluting": 0.0,
+    "bulb_kelvin": 2258.3484,
+    "diffuser": false
+   },
+   "surface": "s_slate",
+   "check": {
+    "ok": true,
+    "score": 0.78,
+    "hard": [],
+    "notes": [
+     "bold: no bold choice, risks being boring"
+    ],
+    "bold": []
+   },
+   "features": {
+    "weight": 0.5144,
+    "softness": 0.4964,
+    "warmth": 0.9688,
+    "vivid": 0.5987,
+    "light": 0.5661,
+    "ornament": 0.1,
+    "shine": 0.9053,
+    "era": 0.5149,
+    "organic": 0.2674,
+    "precious": 0.35
+   },
+   "name": "Hollow Lantern"
+  },
+  {
+   "id": "lamp-b6669427",
+   "type": "lamp",
+   "studio": "sunday_pop",
+   "seed": 6669427,
+   "generation": 1,
+   "parents": [
+    "lamp-2100005"
+   ],
+   "params": {
+    "shade": "dome",
+    "shade_diameter": 39.3375,
+    "shade_depth": 0.3305,
+    "shade_taper": 0.1328,
+    "height": 39.0857,
+    "base": "dome",
+    "base_width": 16.7813,
+    "base_mass": 0.5159,
+    "stem": "rod",
+    "stem_weight": 0.4633,
+    "shade_mat": "enamel",
+    "shade_color": "signal_orange",
+    "base_mat": "enamel",
+    "base_color": "butter",
+    "metal": "brass_polished",
+    "switch": "pull",
+    "finial": "none",
+    "trim": "band",
+    "pleats": 0,
+    "fluting": 0.0,
+    "bulb_kelvin": 2258.3484,
+    "diffuser": false
+   },
+   "surface": "s_ink_blue",
+   "check": {
+    "ok": true,
+    "score": 1.0,
+    "hard": [],
+    "notes": [],
+    "bold": [
+     "colour:signal_orange"
+    ]
+   },
+   "features": {
+    "weight": 0.5606,
+    "softness": 0.4964,
+    "warmth": 0.9643,
+    "vivid": 0.9044,
+    "light": 0.6522,
+    "ornament": 0.18,
+    "shine": 0.9053,
+    "era": 0.5149,
+    "organic": 0.2674,
+    "precious": 0.35
+   },
+   "name": "Pale Weather Beacon"
+  },
+  {
+   "id": "lamp-b3221933",
+   "type": "lamp",
+   "studio": "sunday_pop",
+   "seed": 3221933,
+   "generation": 1,
+   "parents": [
+    "lamp-2100005"
+   ],
+   "params": {
+    "shade": "dome",
+    "shade_diameter": 28.6015,
+    "shade_depth": 0.3305,
+    "shade_taper": 0.1287,
+    "height": 39.0857,
+    "base": "dome",
+    "base_width": 16.7813,
+    "base_mass": 0.3607,
+    "stem": "column",
+    "stem_weight": 0.4633,
+    "shade_mat": "enamel",
+    "shade_color": "tomato",
+    "base_mat": "enamel",
+    "base_color": "butter",
+    "metal": "brass_polished",
+    "switch": "pull",
+    "finial": "none",
+    "trim": "band",
+    "pleats": 0,
+    "fluting": 0.0,
+    "bulb_kelvin": 2258.3484,
+    "diffuser": false
+   },
+   "surface": "s_ink_blue",
+   "check": {
+    "ok": true,
+    "score": 1.0,
+    "hard": [],
+    "notes": [],
+    "bold": [
+     "colour:tomato"
+    ]
+   },
+   "features": {
+    "weight": 0.526,
+    "softness": 0.5514,
+    "warmth": 0.9479,
+    "vivid": 0.8577,
+    "light": 0.611,
+    "ornament": 0.18,
+    "shine": 0.9053,
+    "era": 0.3899,
+    "organic": 0.2674,
+    "precious": 0.35
+   },
+   "name": "Even Light"
+  },
+  {
+   "id": "lamp-b9976024",
+   "type": "lamp",
+   "studio": "sunday_pop",
+   "seed": 9976024,
+   "generation": 1,
+   "parents": [
+    "lamp-2100005"
+   ],
+   "params": {
+    "shade": "dome",
+    "shade_diameter": 28.6015,
+    "shade_depth": 0.3305,
+    "shade_taper": 0.1661,
+    "height": 39.0857,
+    "base": "dome",
+    "base_width": 18.6871,
+    "base_mass": 0.4702,
+    "stem": "rod",
+    "stem_weight": 0.3623,
+    "shade_mat": "enamel",
+    "shade_color": "tomato",
+    "base_mat": "enamel",
+    "base_color": "butter",
+    "metal": "brass_polished",
+    "switch": "pull",
+    "finial": "none",
+    "trim": "band",
+    "pleats": 0,
+    "fluting": 0.0,
+    "bulb_kelvin": 2258.3484,
+    "diffuser": false
+   },
+   "surface": "s_ink_blue",
+   "check": {
+    "ok": true,
+    "score": 1.0,
+    "hard": [],
+    "notes": [],
+    "bold": [
+     "colour:tomato"
+    ]
+   },
+   "features": {
+    "weight": 0.5252,
+    "softness": 0.4964,
+    "warmth": 0.9479,
+    "vivid": 0.8577,
+    "light": 0.611,
+    "ornament": 0.18,
+    "shine": 0.9053,
+    "era": 0.5149,
+    "organic": 0.2674,
+    "precious": 0.35
+   },
+   "name": "Linen Beacon"
+  },
+  {
+   "id": "lamp-b7339216",
+   "type": "lamp",
+   "studio": "sunday_pop",
+   "seed": 7339216,
+   "generation": 1,
+   "parents": [
+    "lamp-2100005"
+   ],
+   "params": {
+    "shade": "dome",
+    "shade_diameter": 28.6015,
+    "shade_depth": 0.3874,
+    "shade_taper": 0.1661,
+    "height": 39.0857,
+    "base": "dome",
+    "base_width": 16.7813,
+    "base_mass": 0.5909,
+    "stem": "rod",
+    "stem_weight": 0.3998,
+    "shade_mat": "enamel",
+    "shade_color": "tomato",
+    "base_mat": "enamel",
+    "base_color": "butter",
+    "metal": "brass_polished",
+    "switch": "pull",
+    "finial": "none",
+    "trim": "band",
+    "pleats": 0,
+    "fluting": 0.0,
+    "bulb_kelvin": 2258.3484,
+    "diffuser": false
+   },
+   "surface": "s_ink_blue",
+   "check": {
+    "ok": true,
+    "score": 1.0,
+    "hard": [],
+    "notes": [],
+    "bold": [
+     "colour:tomato"
+    ]
+   },
+   "features": {
+    "weight": 0.5254,
+    "softness": 0.4964,
+    "warmth": 0.9479,
+    "vivid": 0.8577,
+    "light": 0.611,
+    "ornament": 0.18,
+    "shine": 0.9053,
+    "era": 0.5149,
+    "organic": 0.2674,
+    "precious": 0.35
+   },
+   "name": "Stone Shore Beacon"
+  },
+  {
+   "id": "lamp-b3006681",
+   "type": "lamp",
+   "studio": "sunday_pop",
+   "seed": 3006681,
+   "generation": 1,
+   "parents": [
+    "lamp-2100005"
+   ],
+   "params": {
+    "shade": "dome",
+    "shade_diameter": 28.6015,
+    "shade_depth": 0.4676,
+    "shade_taper": 0.1661,
+    "height": 39.0857,
+    "base": "dome",
+    "base_width": 21.9582,
+    "base_mass": 0.5159,
+    "stem": "rod",
+    "stem_weight": 0.4633,
+    "shade_mat": "enamel",
+    "shade_color": "tomato",
+    "base_mat": "enamel",
+    "base_color": "denim",
+    "metal": "brass_polished",
+    "switch": "pull",
+    "finial": "none",
+    "trim": "band",
+    "pleats": 0,
+    "fluting": 0.0,
+    "bulb_kelvin": 2258.3484,
+    "diffuser": false
+   },
+   "surface": "s_tobacco",
+   "check": {
+    "ok": true,
+    "score": 1.0,
+    "hard": [],
+    "notes": [],
+    "bold": [
+     "colour:tomato"
+    ]
+   },
+   "features": {
+    "weight": 0.5659,
+    "softness": 0.4964,
+    "warmth": 0.7607,
+    "vivid": 0.8294,
+    "light": 0.4808,
+    "ornament": 0.18,
+    "shine": 0.9053,
+    "era": 0.5149,
+    "organic": 0.2674,
+    "precious": 0.35
+   },
+   "name": "Late Lamp"
+  },
+  {
+   "id": "lamp-b9926659",
+   "type": "lamp",
+   "studio": "sunday_pop",
+   "seed": 9926659,
+   "generation": 1,
+   "parents": [
+    "lamp-2100005"
+   ],
+   "params": {
+    "shade": "dome",
+    "shade_diameter": 28.6015,
+    "shade_depth": 0.3305,
+    "shade_taper": 0.1661,
+    "height": 39.0857,
+    "base": "dome",
+    "base_width": 16.7813,
+    "base_mass": 0.4702,
+    "stem": "rod",
+    "stem_weight": 0.6536,
+    "shade_mat": "enamel",
+    "shade_color": "lacquer_red",
+    "base_mat": "enamel",
+    "base_color": "butter",
+    "metal": "brass_polished",
+    "switch": "pull",
+    "finial": "disc",
+    "trim": "band",
+    "pleats": 0,
+    "fluting": 0.0,
+    "bulb_kelvin": 2258.3484,
+    "diffuser": false
+   },
+   "surface": "s_moss",
+   "check": {
+    "ok": true,
+    "score": 1.0,
+    "hard": [],
+    "notes": [],
+    "bold": [
+     "colour:lacquer_red"
+    ]
+   },
+   "features": {
+    "weight": 0.5644,
+    "softness": 0.4964,
+    "warmth": 0.9421,
+    "vivid": 0.7823,
+    "light": 0.5371,
+    "ornament": 0.18,
+    "shine": 0.9053,
+    "era": 0.5149,
+    "organic": 0.2674,
+    "precious": 0.395
+   },
+   "name": "Even Lantern"
+  },
+  {
+   "id": "lamp-b6204671",
+   "type": "lamp",
+   "studio": "sunday_pop",
+   "seed": 6204671,
+   "generation": 1,
+   "parents": [
+    "lamp-2100005"
+   ],
+   "params": {
+    "shade": "dome",
+    "shade_diameter": 28.6015,
+    "shade_depth": 0.3305,
+    "shade_taper": 0.3469,
+    "height": 39.0857,
+    "base": "dome",
+    "base_width": 16.7813,
+    "base_mass": 0.4781,
+    "stem": "rod",
+    "stem_weight": 0.4633,
+    "shade_mat": "enamel",
+    "shade_color": "tomato",
+    "base_mat": "enamel",
+    "base_color": "oat",
+    "metal": "brass_polished",
+    "switch": "pull",
+    "finial": "none",
+    "trim": "band",
+    "pleats": 0,
+    "fluting": 0.0,
+    "bulb_kelvin": 2258.3484,
+    "diffuser": false
+   },
+   "surface": "s_ink_blue",
+   "check": {
+    "ok": true,
+    "score": 1.0,
+    "hard": [],
+    "notes": [],
+    "bold": [
+     "colour:tomato"
+    ]
+   },
+   "features": {
+    "weight": 0.5315,
+    "softness": 0.4964,
+    "warmth": 0.8993,
+    "vivid": 0.8227,
+    "light": 0.5866,
+    "ornament": 0.18,
+    "shine": 0.9053,
+    "era": 0.5149,
+    "organic": 0.2674,
+    "precious": 0.35
+   },
+   "name": "Lark Lamp"
+  },
+  {
+   "id": "lamp-b4159757",
+   "type": "lamp",
+   "studio": "sunday_pop",
+   "seed": 4159757,
+   "generation": 1,
+   "parents": [
+    "lamp-2100005"
+   ],
+   "params": {
+    "shade": "dome",
+    "shade_diameter": 28.6015,
+    "shade_depth": 0.3305,
+    "shade_taper": 0.1661,
+    "height": 39.0857,
+    "base": "dome",
+    "base_width": 16.7813,
+    "base_mass": 0.5159,
+    "stem": "rod",
+    "stem_weight": 0.4633,
+    "shade_mat": "enamel",
+    "shade_color": "tomato",
+    "base_mat": "enamel",
+    "base_color": "oat",
+    "metal": "brass_polished",
+    "switch": "pull",
+    "finial": "acorn",
+    "trim": "band",
+    "pleats": 0,
+    "fluting": 0.2194,
+    "bulb_kelvin": 2258.3484,
+    "diffuser": false
+   },
+   "surface": "s_ink_blue",
+   "check": {
+    "ok": true,
+    "score": 1.0,
+    "hard": [],
+    "notes": [],
+    "bold": [
+     "colour:tomato"
+    ]
+   },
+   "features": {
+    "weight": 0.5332,
+    "softness": 0.4964,
+    "warmth": 0.8993,
+    "vivid": 0.8227,
+    "light": 0.5866,
+    "ornament": 0.3258,
+    "shine": 0.9053,
+    "era": 0.5149,
+    "organic": 0.2674,
+    "precious": 0.395
+   },
+   "name": "Orchard Harbour Lantern"
+  }
+ ]
+}
