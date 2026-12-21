@@ -27,7 +27,7 @@ Read this first after any restart. Newest log entries at the top.
 | Business docs | done | docs/business/ (subagent, web-sourced; start with the ring) |
 | Quality loop | 2 of 8 rounds | Rounds logged in docs/PASSES.md; capture `node web/scripts/capture.cjs <n>` with `npx vite --port 5173` running |
 | Fake test | round 1: 14/30 fake | Fixes needed: watches (hover + blank dials, `art/blender/products/watch.py`), chair back symmetry, glasses rims. Lamp cord fixed |
-| e2e 200 items | scroll+profile+drop passed; last assertion updated, rerun in progress | `cd web && npm run e2e` |
+| e2e 200 items | **passing** (3.2 min, 21 Dec, 95-item catalogue) | `cd web && npm run e2e`; profile screenshot `preview/shots/e2e_profile.png` |
 | Improvement passes | not started | |
 
 ## Blocked / denied

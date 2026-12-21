@@ -32,6 +32,10 @@ Before the round-1 critique (seam at the top, line jammed into it):
 
 ![drop](shots/r2_drop.png)
 
+## 6b. Profile after the automated 200-item journey (e2e test)
+
+![e2e profile](shots/e2e_profile.png)
+
 ## 7. Taste model comparison (simulated people)
 
 ![sim](sim_compare.svg)

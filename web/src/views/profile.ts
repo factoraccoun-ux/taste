@@ -49,6 +49,7 @@ export async function renderProfile(root: HTMLElement, picker: Picker, back: () 
     <div class="wrap">
       <p class="label">Your taste · from ${n} thing${n === 1 ? '' : 's'} you looked at</p>
       <h1 style="margin-top:12px">${prof.learning ? 'Still learning.' : 'This is what<br>stops you.'}</h1>
+      ${held.length ? `<p class="label" style="margin:22px 0 10px">What held you longest</p><div class="strip">${held.map((s) => `<a href="#/item/${s.id}" style="background-image:url(${src(s.img.s)})" aria-label="${esc(s.name)}"><span>${esc(s.name)}</span></a>`).join('')}</div>` : ''}
       <div class="sentences" role="list">
         ${prof.sentences
           .map(
@@ -61,7 +62,6 @@ export async function renderProfile(root: HTMLElement, picker: Picker, back: () 
       </div>
       <p class="body">Written from what you did, not what you said: how long you stopped, what you came back to, what you opened, what you flicked past. If a line is wrong, say so and it changes.</p>
 
-      ${held.length ? `<h2>What held you longest</h2><div class="strip">${held.map((s) => `<a href="#/item/${s.id}" style="background-image:url(${src(s.img.s)})" aria-label="${esc(s.name)}"><span>${esc(s.name)}</span></a>`).join('')}</div>` : ''}
 
       ${history.length > 1 ? `<h2>How it moved</h2>${history.map((h) => `<div style="padding:12px 0;border-bottom:1px solid var(--hair)"><p class="label">${new Date(h.t).toLocaleString('en-GB', { dateStyle: 'medium', timeStyle: 'short' })}</p><p class="body" style="color:var(--ink)">${h.sentences.map(esc).join(' ')}</p></div>`).join('')}` : ''}
 
