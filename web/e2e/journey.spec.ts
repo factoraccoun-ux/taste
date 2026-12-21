@@ -54,7 +54,7 @@ test('scroll 200 items, build a profile, reach the drop', async ({ page }) => {
   const drops = page.locator('.dropitem')
   expect(await drops.count()).toBeGreaterThanOrEqual(1)
   await drops.first().click()
-  await expect(page.locator('.item [data-reserve]')).toContainText('MOCK')
+  await expect(page.locator('.item')).toContainText('Mock · nothing is charged or made')
   await page.locator('.item [data-reserve]').click()
   await expect(page.locator('.item [data-reserve]')).toContainText('Your name is down')
   expect(errors).toEqual([])

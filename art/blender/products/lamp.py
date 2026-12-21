@@ -752,9 +752,12 @@ def build_cord(p: dict, base_r: float, z_exit: float, mat, switch: bool, metal) 
     """Cord leaves the back of the base and trails across the surface to the right, out of the light."""
     cr = 0.26 * CM
     y0 = base_r * 0.97
-    pts = [(0.0, y0 - 0.3 * CM, z_exit), (0.0, y0 + 1.0 * CM, max(cr, z_exit * 0.6)), (0.6 * CM, y0 + 3.5 * CM, cr),
-           (4 * CM, y0 + 9 * CM, cr), (12 * CM, y0 + 14 * CM, cr), (24 * CM, y0 + 16 * CM, cr),
-           (40 * CM, y0 + 22 * CM, cr), (70 * CM, y0 + 40 * CM, cr), (120 * CM, y0 + 80 * CM, cr)]
+    # drops to the floor behind the base, then wanders off sideways in a loose S, staying on the floor
+    # (running straight back into the sweep read as a rigid wire climbing into the air)
+    pts = [(0.0, y0 - 0.3 * CM, z_exit), (0.0, y0 + 1.2 * CM, max(cr, z_exit * 0.5)), (1.2 * CM, y0 + 3.2 * CM, cr),
+           (5 * CM, y0 + 4.5 * CM, cr), (11 * CM, y0 + 2.5 * CM, cr), (18 * CM, y0 - 1.5 * CM, cr),
+           (27 * CM, y0 - 3.0 * CM, cr), (38 * CM, y0 - 1.0 * CM, cr), (55 * CM, y0 + 1.5 * CM, cr),
+           (90 * CM, y0 - 2.0 * CM, cr)]
     c = geo.sweep("cord", pts, cr, resolution=12)
     for poly in c.data.polygons:
         poly.use_smooth = True

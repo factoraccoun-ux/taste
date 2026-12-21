@@ -40,8 +40,10 @@ void main(){
   vec2 d = (q - lp) / max(sz * 0.75, vec2(0.05));
   float g = exp(-dot(d, d));
   float lum = dot(c, vec3(0.2126, 0.7152, 0.0722));
-  float gain = 1.0 + (0.16 * g * (0.35 + shift)) * (0.4 + 0.6 * smoothstep(0.02, 0.35, lum)) + 0.06 * lift;
+  // lift shadows and mids more than highlights so nothing clips (about +0.4 EV at most)
+  float gain = 1.0 + (0.09 * g * (0.3 + shift)) * (1.0 - smoothstep(0.45, 0.9, lum)) + 0.03 * lift * (1.0 - lum);
   c *= gain;
+  c = c / (1.0 + max(vec3(0.0), c - 0.92) * 2.0);
   c *= vec3(1.0 + 0.045 * warm, 1.0 + 0.012 * warm, 1.0 - 0.05 * warm);
   o = vec4(c, 1.0);
 }`
