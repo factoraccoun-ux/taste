@@ -686,6 +686,700 @@
     "precious": 0.395
    },
    "name": "Orchard Harbour Lantern"
+  },
+  {
+   "id": "chair-b4108555",
+   "type": "chair",
+   "studio": "verdigris",
+   "seed": 4108555,
+   "generation": 1,
+   "parents": [
+    "chair-2100026",
+    "ring-2100024"
+   ],
+   "params": {
+    "archetype": "armchair",
+    "seat_height": 43.221,
+    "seat_width": 66.0998,
+    "seat_depth": 64.6689,
+    "back_height": 36.0,
+    "back_angle": 11.8848,
+    "back_shape": "wrap",
+    "roundness": 0.5763,
+    "leg_style": "tapered",
+    "leg_count": 4,
+    "leg_thick": 3.8334,
+    "stretchers": false,
+    "arms": "none",
+    "upholstery": "full",
+    "cushion": 14.6346,
+    "softness": 0.4738,
+    "piping": "self",
+    "tufting": "none",
+    "cover": "suede",
+    "frame": "walnut",
+    "wood": "cherry",
+    "cover_color": "graphite",
+    "frame_color": "rust",
+    "accent_color": "blush"
+   },
+   "surface": "s_sand",
+   "check": {
+    "ok": true,
+    "score": 0.78,
+    "hard": [],
+    "notes": [
+     "bold: no bold choice, risks being boring"
+    ],
+    "bold": []
+   },
+   "features": {
+    "weight": 0.5663,
+    "softness": 0.7267,
+    "warmth": 0.6002,
+    "vivid": 0.1887,
+    "light": 0.2216,
+    "ornament": 0.25,
+    "shine": 0.1024,
+    "era": 0.2824,
+    "organic": 0.6543,
+    "precious": 0.375
+   },
+   "name": "Harbour Seat"
+  },
+  {
+   "id": "chair-b2779022",
+   "type": "chair",
+   "studio": "verdigris",
+   "seed": 2779022,
+   "generation": 1,
+   "parents": [
+    "chair-2100026",
+    "lamp-2100040"
+   ],
+   "params": {
+    "archetype": "armchair",
+    "seat_height": 43.221,
+    "seat_width": 66.0998,
+    "seat_depth": 59.3526,
+    "back_height": 49.025,
+    "back_angle": 11.8848,
+    "back_shape": "wrap",
+    "roundness": 0.988,
+    "leg_style": "tapered",
+    "leg_count": 4,
+    "leg_thick": 3.8334,
+    "stretchers": false,
+    "arms": "none",
+    "upholstery": "full",
+    "cushion": 13.2548,
+    "softness": 0.4738,
+    "piping": "self",
+    "tufting": "none",
+    "cover": "suede",
+    "frame": "walnut",
+    "wood": "cherry",
+    "cover_color": "sage",
+    "frame_color": "cognac",
+    "accent_color": "rust"
+   },
+   "surface": "s_plum_brown",
+   "check": {
+    "ok": true,
+    "score": 1.0,
+    "hard": [],
+    "notes": [],
+    "bold": [
+     "tub silhouette"
+    ]
+   },
+   "features": {
+    "weight": 0.5578,
+    "softness": 0.7946,
+    "warmth": 0.6706,
+    "vivid": 0.2376,
+    "light": 0.5226,
+    "ornament": 0.25,
+    "shine": 0.1024,
+    "era": 0.2824,
+    "organic": 0.6543,
+    "precious": 0.375
+   },
+   "name": "Slow Perch"
+  },
+  {
+   "id": "chair-b7066564",
+   "type": "chair",
+   "studio": "verdigris",
+   "seed": 7066564,
+   "generation": 1,
+   "parents": [
+    "chair-2100026"
+   ],
+   "params": {
+    "archetype": "armchair",
+    "seat_height": 43.221,
+    "seat_width": 60.4506,
+    "seat_depth": 64.2574,
+    "back_height": 33.9419,
+    "back_angle": 8.8886,
+    "back_shape": "wrap",
+    "roundness": 0.8344,
+    "leg_style": "tapered",
+    "leg_count": 4,
+    "leg_thick": 3.8334,
+    "stretchers": true,
+    "arms": "none",
+    "upholstery": "full",
+    "cushion": 11.7331,
+    "softness": 0.4738,
+    "piping": "self",
+    "tufting": "buttons",
+    "cover": "suede",
+    "frame": "walnut",
+    "wood": "cherry",
+    "cover_color": "forest",
+    "frame_color": "clay",
+    "accent_color": "clay"
+   },
+   "surface": "s_sand",
+   "check": {
+    "ok": true,
+    "score": 1.0,
+    "hard": [],
+    "notes": [],
+    "bold": [
+     "tub silhouette"
+    ]
+   },
+   "features": {
+    "weight": 0.5568,
+    "softness": 0.7693,
+    "warmth": 0.6323,
+    "vivid": 0.3784,
+    "light": 0.2922,
+    "ornament": 0.63,
+    "shine": 0.1024,
+    "era": 0.2074,
+    "organic": 0.6543,
+    "precious": 0.375
+   },
+   "name": "Cellar Perch"
+  },
+  {
+   "id": "lamp-b7158656",
+   "type": "lamp",
+   "studio": "sunday_pop",
+   "seed": 7158656,
+   "generation": 1,
+   "parents": [
+    "lamp-2100005"
+   ],
+   "params": {
+    "shade": "dome",
+    "shade_diameter": 28.6015,
+    "shade_depth": 0.2727,
+    "shade_taper": 0.1661,
+    "height": 39.0857,
+    "base": "dome",
+    "base_width": 16.7813,
+    "base_mass": 0.5159,
+    "stem": "rod",
+    "stem_weight": 0.4633,
+    "shade_mat": "enamel",
+    "shade_color": "tomato",
+    "base_mat": "enamel",
+    "base_color": "peach",
+    "metal": "brass_polished",
+    "switch": "pull",
+    "finial": "none",
+    "trim": "band",
+    "pleats": 0,
+    "fluting": 0.0,
+    "bulb_kelvin": 2336.6963,
+    "diffuser": false
+   },
+   "surface": "s_ink_blue",
+   "check": {
+    "ok": true,
+    "score": 0.85,
+    "hard": [],
+    "notes": [
+     "proportion: dome shade is stretched"
+    ],
+    "bold": [
+     "colour:tomato"
+    ]
+   },
+   "features": {
+    "weight": 0.5332,
+    "softness": 0.4964,
+    "warmth": 0.9712,
+    "vivid": 0.8456,
+    "light": 0.5753,
+    "ornament": 0.18,
+    "shine": 0.9053,
+    "era": 0.5149,
+    "organic": 0.2674,
+    "precious": 0.35
+   },
+   "name": "Night Glow"
+  },
+  {
+   "id": "lamp-b6324641",
+   "type": "lamp",
+   "studio": "sunday_pop",
+   "seed": 6324641,
+   "generation": 1,
+   "parents": [
+    "lamp-2100005"
+   ],
+   "params": {
+    "shade": "dome",
+    "shade_diameter": 24.1077,
+    "shade_depth": 0.3481,
+    "shade_taper": 0.1661,
+    "height": 39.0857,
+    "base": "cone",
+    "base_width": 17.7349,
+    "base_mass": 0.5159,
+    "stem": "rod",
+    "stem_weight": 0.4633,
+    "shade_mat": "enamel",
+    "shade_color": "rust",
+    "base_mat": "enamel",
+    "base_color": "mustard",
+    "metal": "brass_polished",
+    "switch": "pull",
+    "finial": "none",
+    "trim": "band",
+    "pleats": 0,
+    "fluting": 0.0,
+    "bulb_kelvin": 2258.3484,
+    "diffuser": false
+   },
+   "surface": "s_ink_blue",
+   "check": {
+    "ok": true,
+    "score": 1.0,
+    "hard": [],
+    "notes": [],
+    "bold": [
+     "colour:mustard"
+    ]
+   },
+   "features": {
+    "weight": 0.5625,
+    "softness": 0.4098,
+    "warmth": 0.9786,
+    "vivid": 0.75,
+    "light": 0.5177,
+    "ornament": 0.18,
+    "shine": 0.9053,
+    "era": 0.5149,
+    "organic": 0.2674,
+    "precious": 0.35
+   },
+   "name": "Paper Quarry Lantern"
+  },
+  {
+   "id": "lamp-b5513945",
+   "type": "lamp",
+   "studio": "sunday_pop",
+   "seed": 5513945,
+   "generation": 1,
+   "parents": [
+    "lamp-2100005"
+   ],
+   "params": {
+    "shade": "dome",
+    "shade_diameter": 28.6015,
+    "shade_depth": 0.4336,
+    "shade_taper": 0.2081,
+    "height": 39.0857,
+    "base": "dome",
+    "base_width": 15.1683,
+    "base_mass": 0.3872,
+    "stem": "rod",
+    "stem_weight": 0.4633,
+    "shade_mat": "enamel",
+    "shade_color": "tomato",
+    "base_mat": "enamel",
+    "base_color": "butter",
+    "metal": "brass_polished",
+    "switch": "pull",
+    "finial": "none",
+    "trim": "band",
+    "pleats": 0,
+    "fluting": 0.0,
+    "bulb_kelvin": 2242.732,
+    "diffuser": false
+   },
+   "surface": "s_ink_blue",
+   "check": {
+    "ok": true,
+    "score": 1.0,
+    "hard": [],
+    "notes": [],
+    "bold": [
+     "colour:tomato"
+    ]
+   },
+   "features": {
+    "weight": 0.5176,
+    "softness": 0.4964,
+    "warmth": 0.9479,
+    "vivid": 0.8577,
+    "light": 0.611,
+    "ornament": 0.18,
+    "shine": 0.9053,
+    "era": 0.5149,
+    "organic": 0.2674,
+    "precious": 0.35
+   },
+   "name": "Dry Room Light"
+  },
+  {
+   "id": "lamp-b3174893",
+   "type": "lamp",
+   "studio": "sunday_pop",
+   "seed": 3174893,
+   "generation": 1,
+   "parents": [
+    "lamp-2100005"
+   ],
+   "params": {
+    "shade": "dome",
+    "shade_diameter": 28.6015,
+    "shade_depth": 0.3305,
+    "shade_taper": 0.1661,
+    "height": 39.0857,
+    "base": "dome",
+    "base_width": 16.7813,
+    "base_mass": 0.5159,
+    "stem": "rod",
+    "stem_weight": 0.4633,
+    "shade_mat": "enamel",
+    "shade_color": "tomato",
+    "base_mat": "enamel",
+    "base_color": "butter",
+    "metal": "brass_polished",
+    "switch": "pull",
+    "finial": "none",
+    "trim": "band",
+    "pleats": 0,
+    "fluting": 0.0,
+    "bulb_kelvin": 2258.3484,
+    "diffuser": false
+   },
+   "surface": "s_ink_blue",
+   "check": {
+    "ok": true,
+    "score": 1.0,
+    "hard": [],
+    "notes": [],
+    "bold": [
+     "colour:tomato"
+    ]
+   },
+   "features": {
+    "weight": 0.5332,
+    "softness": 0.4964,
+    "warmth": 0.9479,
+    "vivid": 0.8577,
+    "light": 0.611,
+    "ornament": 0.18,
+    "shine": 0.9053,
+    "era": 0.5149,
+    "organic": 0.2674,
+    "precious": 0.35
+   },
+   "name": "Stone Lamp"
+  },
+  {
+   "id": "lamp-b6326075",
+   "type": "lamp",
+   "studio": "sunday_pop",
+   "seed": 6326075,
+   "generation": 1,
+   "parents": [
+    "lamp-2100005"
+   ],
+   "params": {
+    "shade": "dome",
+    "shade_diameter": 29.9684,
+    "shade_depth": 0.3706,
+    "shade_taper": 0.1661,
+    "height": 39.0857,
+    "base": "dome",
+    "base_width": 15.854,
+    "base_mass": 0.5159,
+    "stem": "rod",
+    "stem_weight": 0.349,
+    "shade_mat": "enamel",
+    "shade_color": "tomato",
+    "base_mat": "enamel",
+    "base_color": "honey",
+    "metal": "brass_polished",
+    "switch": "pull",
+    "finial": "none",
+    "trim": "band",
+    "pleats": 0,
+    "fluting": 0.1444,
+    "bulb_kelvin": 2266.4155,
+    "diffuser": false
+   },
+   "surface": "s_ink_blue",
+   "check": {
+    "ok": true,
+    "score": 1.0,
+    "hard": [],
+    "notes": [],
+    "bold": [
+     "colour:tomato"
+    ]
+   },
+   "features": {
+    "weight": 0.5108,
+    "softness": 0.4964,
+    "warmth": 0.965,
+    "vivid": 0.8609,
+    "light": 0.5665,
+    "ornament": 0.2233,
+    "shine": 0.9053,
+    "era": 0.5149,
+    "organic": 0.2674,
+    "precious": 0.35
+   },
+   "name": "Second Harbour Light"
+  },
+  {
+   "id": "lamp-b1341198",
+   "type": "lamp",
+   "studio": "sunday_pop",
+   "seed": 1341198,
+   "generation": 1,
+   "parents": [
+    "lamp-2100005"
+   ],
+   "params": {
+    "shade": "dome",
+    "shade_diameter": 19.7021,
+    "shade_depth": 0.3305,
+    "shade_taper": 0.1661,
+    "height": 39.0857,
+    "base": "dome",
+    "base_width": 16.7813,
+    "base_mass": 0.5159,
+    "stem": "rod",
+    "stem_weight": 0.4633,
+    "shade_mat": "enamel",
+    "shade_color": "lemon",
+    "base_mat": "enamel",
+    "base_color": "butter",
+    "metal": "brass_polished",
+    "switch": "pull",
+    "finial": "none",
+    "trim": "band",
+    "pleats": 0,
+    "fluting": 0.0,
+    "bulb_kelvin": 2258.3484,
+    "diffuser": false
+   },
+   "surface": "s_ink_blue",
+   "check": {
+    "ok": true,
+    "score": 1.0,
+    "hard": [],
+    "notes": [],
+    "bold": [
+     "colour:lemon"
+    ]
+   },
+   "features": {
+    "weight": 0.5104,
+    "softness": 0.4964,
+    "warmth": 0.9221,
+    "vivid": 0.8309,
+    "light": 0.8212,
+    "ornament": 0.18,
+    "shine": 0.9053,
+    "era": 0.5149,
+    "organic": 0.2674,
+    "precious": 0.35
+   },
+   "name": "Tidal Lamp"
+  },
+  {
+   "id": "lamp-b3858627",
+   "type": "lamp",
+   "studio": "sunday_pop",
+   "seed": 3858627,
+   "generation": 1,
+   "parents": [
+    "lamp-2100005"
+   ],
+   "params": {
+    "shade": "dome",
+    "shade_diameter": 26.9525,
+    "shade_depth": 0.3305,
+    "shade_taper": 0.1783,
+    "height": 35.6004,
+    "base": "dome",
+    "base_width": 14.8942,
+    "base_mass": 0.5159,
+    "stem": "rod",
+    "stem_weight": 0.4633,
+    "shade_mat": "enamel",
+    "shade_color": "signal_orange",
+    "base_mat": "enamel",
+    "base_color": "peach",
+    "metal": "brass_polished",
+    "switch": "pull",
+    "finial": "acorn",
+    "trim": "band",
+    "pleats": 0,
+    "fluting": 0.0,
+    "bulb_kelvin": 2201.948,
+    "diffuser": false
+   },
+   "surface": "s_ink_blue",
+   "check": {
+    "ok": true,
+    "score": 1.0,
+    "hard": [],
+    "notes": [],
+    "bold": [
+     "colour:signal_orange"
+    ]
+   },
+   "features": {
+    "weight": 0.5238,
+    "softness": 0.4964,
+    "warmth": 0.9875,
+    "vivid": 0.8924,
+    "light": 0.6166,
+    "ornament": 0.26,
+    "shine": 0.9053,
+    "era": 0.5149,
+    "organic": 0.2674,
+    "precious": 0.395
+   },
+   "name": "Low Moon Glow"
+  },
+  {
+   "id": "lamp-b9498034",
+   "type": "lamp",
+   "studio": "sunday_pop",
+   "seed": 9498034,
+   "generation": 1,
+   "parents": [
+    "lamp-2100005"
+   ],
+   "params": {
+    "shade": "dome",
+    "shade_diameter": 28.6015,
+    "shade_depth": 0.3305,
+    "shade_taper": 0.1661,
+    "height": 39.0857,
+    "base": "dome",
+    "base_width": 16.7813,
+    "base_mass": 0.4753,
+    "stem": "rod",
+    "stem_weight": 0.4633,
+    "shade_mat": "enamel",
+    "shade_color": "rust",
+    "base_mat": "enamel",
+    "base_color": "mustard",
+    "metal": "brass_polished",
+    "switch": "pull",
+    "finial": "none",
+    "trim": "band",
+    "pleats": 0,
+    "fluting": 0.0,
+    "bulb_kelvin": 2326.7174,
+    "diffuser": false
+   },
+   "surface": "s_ink_blue",
+   "check": {
+    "ok": true,
+    "score": 1.0,
+    "hard": [],
+    "notes": [],
+    "bold": [
+     "colour:mustard"
+    ]
+   },
+   "features": {
+    "weight": 0.5313,
+    "softness": 0.4964,
+    "warmth": 0.9786,
+    "vivid": 0.75,
+    "light": 0.5177,
+    "ornament": 0.18,
+    "shine": 0.9053,
+    "era": 0.5149,
+    "organic": 0.2674,
+    "precious": 0.35
+   },
+   "name": "Late Lamp"
+  },
+  {
+   "id": "lamp-b8154324",
+   "type": "lamp",
+   "studio": "sunday_pop",
+   "seed": 8154324,
+   "generation": 1,
+   "parents": [
+    "lamp-2100005"
+   ],
+   "params": {
+    "shade": "dome",
+    "shade_diameter": 28.6015,
+    "shade_depth": 0.3305,
+    "shade_taper": 0.1661,
+    "height": 39.0857,
+    "base": "dome",
+    "base_width": 17.1181,
+    "base_mass": 0.5159,
+    "stem": "rod",
+    "stem_weight": 0.4633,
+    "shade_mat": "enamel",
+    "shade_color": "rust",
+    "base_mat": "enamel",
+    "base_color": "butter",
+    "metal": "brass_polished",
+    "switch": "pull",
+    "finial": "none",
+    "trim": "band",
+    "pleats": 0,
+    "fluting": 0.0,
+    "bulb_kelvin": 2258.3484,
+    "diffuser": false
+   },
+   "surface": "s_ink_blue",
+   "check": {
+    "ok": true,
+    "score": 0.78,
+    "hard": [],
+    "notes": [
+     "bold: no bold choice, risks being boring"
+    ],
+    "bold": []
+   },
+   "features": {
+    "weight": 0.5353,
+    "softness": 0.4964,
+    "warmth": 0.9688,
+    "vivid": 0.5987,
+    "light": 0.5661,
+    "ornament": 0.18,
+    "shine": 0.9053,
+    "era": 0.5149,
+    "organic": 0.2674,
+    "precious": 0.35
+   },
+   "name": "Cellar Hours Glow"
   }
  ]
 }
