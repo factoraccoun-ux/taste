@@ -1,0 +1,253 @@
+[
+ {
+  "id": "lamp-2100077",
+  "type": "lamp",
+  "name": "Soft Beacon",
+  "hits": [
+   {
+    "signature": "mushroom_glass",
+    "reference": "Artemide Nesso / Panthella family (mushroom dome shade over a trumpet or flared stem)",
+    "matched": [
+     "shade in ('dome',)",
+     "shade_diameter > 34",
+     "base in ('cone', 'dome')",
+     "height < 45"
+    ],
+    "of": 5
+   }
+  ],
+  "status": "needs_review"
+ },
+ {
+  "id": "sunglasses-2100065",
+  "type": "sunglasses",
+  "name": "Stone Hours Frame",
+  "hits": [
+   {
+    "signature": "aviator_classic",
+    "reference": "Ray-Ban Aviator (teardrop, double bar, gold wire, green/grey lens)",
+    "matched": [
+     "lens_shape in ('aviator',)",
+     "bridge in ('double_bar',)",
+     "frame_material in ('gold_18k', 'brass_aged')",
+     "lens_color in ('olive', 'forest', 'graphite', 'moss')"
+    ],
+    "of": 5
+   }
+  ],
+  "status": "needs_review"
+ },
+ {
+  "id": "lamp-2100196",
+  "type": "lamp",
+  "name": "Wide Lamp",
+  "hits": [
+   {
+    "signature": "mushroom_glass",
+    "reference": "Artemide Nesso / Panthella family (mushroom dome shade over a trumpet or flared stem)",
+    "matched": [
+     "shade in ('dome',)",
+     "shade_diameter > 34",
+     "base in ('cone', 'dome')",
+     "shade_mat in ('glass_opal', 'porcelain_matte')",
+     "height < 45"
+    ],
+    "of": 5
+   }
+  ],
+  "status": "needs_review"
+ },
+ {
+  "id": "sunglasses-2100271",
+  "type": "sunglasses",
+  "name": "Salt Glass",
+  "hits": [
+   {
+    "signature": "aviator_classic",
+    "reference": "Ray-Ban Aviator (teardrop, double bar, gold wire, green/grey lens)",
+    "matched": [
+     "bridge in ('double_bar',)",
+     "frame_material in ('gold_18k', 'brass_aged')",
+     "lens_color in ('olive', 'forest', 'graphite', 'moss')",
+     "rim < 1.6"
+    ],
+    "of": 5
+   }
+  ],
+  "status": "needs_review"
+ },
+ {
+  "id": "watch-2100237",
+  "type": "watch",
+  "name": "Field Watch",
+  "hits": [
+   {
+    "signature": "octagon_screws",
+    "reference": "Audemars Piguet Royal Oak (octagonal bezel, integrated steel bracelet)",
+    "matched": [
+     "strap in ('bracelet',)",
+     "case_metal in ('steel_brushed', 'steel_polished')",
+     "dial_finish in ('grained',)",
+     "hands in ('baton',)"
+    ],
+    "of": 5
+   }
+  ],
+  "status": "needs_review"
+ },
+ {
+  "id": "chair-2100250",
+  "type": "chair",
+  "name": "Night Stool",
+  "hits": [
+   {
+    "signature": "cantilever_tube",
+    "reference": "Marcel Breuer Cesca (cantilevered chrome tube, cane seat and back)",
+    "matched": [
+     "leg_style in ('sled',)",
+     "frame in ('steel_polished', 'steel_brushed')",
+     "archetype in ('dining',)",
+     "cover in ('canvas', 'linen')",
+     "back_shape in ('panel',)"
+    ],
+    "of": 5
+   }
+  ],
+  "status": "needs_review"
+ },
+ {
+  "id": "sunglasses-2100032",
+  "type": "sunglasses",
+  "name": "August Moon Visor",
+  "hits": [
+   {
+    "signature": "aviator_classic",
+    "reference": "Ray-Ban Aviator (teardrop, double bar, gold wire, green/grey lens)",
+    "matched": [
+     "lens_shape in ('aviator',)",
+     "bridge in ('double_bar',)",
+     "frame_material in ('gold_18k', 'brass_aged')",
+     "rim < 1.6"
+    ],
+    "of": 5
+   }
+  ],
+  "status": "needs_review"
+ },
+ {
+  "id": "watch-2100084",
+  "type": "watch",
+  "name": "Even Harbour Minute",
+  "hits": [
+   {
+    "signature": "dive_classic",
+    "reference": "Rolex Submariner (black rotating bezel, black dial, steel bracelet, date)",
+    "matched": [
+     "bezel in ('rotating',)",
+     "dial_color in ('soot', 'ink', 'graphite')",
+     "case_metal in ('steel_polished', 'steel_brushed')",
+     "date",
+     "indices in ('dots',)"
+    ],
+    "of": 6
+   }
+  ],
+  "status": "needs_review"
+ },
+ {
+  "id": "watch-2100105",
+  "type": "watch",
+  "name": "Dry Tide",
+  "hits": [
+   {
+    "signature": "octagon_screws",
+    "reference": "Audemars Piguet Royal Oak (octagonal bezel, integrated steel bracelet)",
+    "matched": [
+     "strap in ('bracelet',)",
+     "case_metal in ('steel_brushed', 'steel_polished')",
+     "dial_finish in ('grained',)",
+     "hands in ('baton',)"
+    ],
+    "of": 5
+   }
+  ],
+  "status": "needs_review"
+ },
+ {
+  "id": "sunglasses-2100057",
+  "type": "sunglasses",
+  "name": "Still Glass",
+  "hits": [
+   {
+    "signature": "aviator_classic",
+    "reference": "Ray-Ban Aviator (teardrop, double bar, gold wire, green/grey lens)",
+    "matched": [
+     "lens_shape in ('aviator',)",
+     "bridge in ('double_bar',)",
+     "frame_material in ('gold_18k', 'brass_aged')",
+     "rim < 1.6"
+    ],
+    "of": 5
+   }
+  ],
+  "status": "needs_review"
+ },
+ {
+  "id": "sunglasses-2100070",
+  "type": "sunglasses",
+  "name": "Small Frame",
+  "hits": [
+   {
+    "signature": "aviator_classic",
+    "reference": "Ray-Ban Aviator (teardrop, double bar, gold wire, green/grey lens)",
+    "matched": [
+     "lens_shape in ('aviator',)",
+     "bridge in ('double_bar',)",
+     "frame_material in ('gold_18k', 'brass_aged')",
+     "rim < 1.6"
+    ],
+    "of": 5
+   }
+  ],
+  "status": "needs_review"
+ },
+ {
+  "id": "sunglasses-2100091",
+  "type": "sunglasses",
+  "name": "Second Glass",
+  "hits": [
+   {
+    "signature": "aviator_classic",
+    "reference": "Ray-Ban Aviator (teardrop, double bar, gold wire, green/grey lens)",
+    "matched": [
+     "lens_shape in ('aviator',)",
+     "bridge in ('double_bar',)",
+     "frame_material in ('gold_18k', 'brass_aged')",
+     "rim < 1.6"
+    ],
+    "of": 5
+   }
+  ],
+  "status": "needs_review"
+ },
+ {
+  "id": "watch-2100202",
+  "type": "watch",
+  "name": "Lark Hour",
+  "hits": [
+   {
+    "signature": "dive_classic",
+    "reference": "Rolex Submariner (black rotating bezel, black dial, steel bracelet, date)",
+    "matched": [
+     "bezel in ('rotating',)",
+     "dial_color in ('soot', 'ink', 'graphite')",
+     "strap in ('bracelet',)",
+     "case_metal in ('steel_polished', 'steel_brushed')",
+     "date"
+    ],
+    "of": 6
+   }
+  ],
+  "status": "needs_review"
+ }
+]

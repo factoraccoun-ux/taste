@@ -187,6 +187,12 @@ def main() -> None:
     ap.add_argument("--force", action="store_true")
     a = ap.parse_args()
     designs = load_designs(Path(a.designs))
+    # brand review step: anything flagged stays out of the feed until a person clears it
+    review = ROOT / "art" / "brand_review.json"
+    if review.exists():
+        held = {r["id"] for r in json.loads(review.read_text()) if r.get("status") != "cleared"}
+        designs = {k: v for k, v in designs.items() if k not in held}
+        print(f"brand review: holding back {len(held)} designs")
     rep = process(Path(a.renders), designs, Path(a.web), force=a.force)
     web = Path(a.web)
     order = sorted(rep["ok"], key=lambda e: -e["score"])
