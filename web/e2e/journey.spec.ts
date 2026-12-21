@@ -33,7 +33,7 @@ test('scroll 200 items, build a profile, reach the drop', async ({ page }) => {
       }
     }
     // linger on some things, skip others: a person with a taste for some types
-    const dwell = active && /ring|lamp|mug/.test(active.type) ? 2600 : 250
+    const dwell = active && /ring|lamp/.test(active.type) && items % 2 === 0 ? 1900 : 220
     await page.waitForTimeout(dwell)
     await page.keyboard.press('ArrowDown')
     await page.waitForTimeout(380)

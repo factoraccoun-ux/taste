@@ -29,8 +29,8 @@ from taste_engine.naming import name_for  # noqa: E402
 from taste_engine.palette import COLORS, SURFACES  # noqa: E402
 from taste_engine.studios import STUDIOS  # noqa: E402
 
-L_SIZE = (1080, 1350)
-S_SIZE = (540, 675)
+L_SIZE = (720, 900)
+S_SIZE = (360, 450)
 
 
 def grain(im: Image.Image, amount: float = 1.6, seed: int = 0) -> Image.Image:
