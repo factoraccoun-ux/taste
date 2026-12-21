@@ -18,14 +18,16 @@ Read this first after any restart. Newest log entries at the top.
 | Foundation (docs, scaffold, CI) | done | |
 | Engine (genomes, 12 studios, rules, breeding, checker) | done | `engine/taste_engine/` |
 | Builders | mug done (lead); lamp, chair, sunglasses, ring, watch written by subagents that stopped at a rate limit mid-iteration | Draft renders look good. Known defects: lamps not lit (no shade glow), watches hover a few mm and dials read blank, ring setting sometimes odd, lamp cord floats. Handbag, cap, sneaker not started |
-| Launch collection | rendering | 462 selected at 540×675 / 16 spp. Sizes 540×675 and 270×338 (decision 12) |
+| Launch collection | rendering, ~95/462 at 22:50 UTC 21 Dec | 462 selected at 540×675 / 16 spp, about 5 per minute with two renders. **Resume:** see "How to resume" step 3. After it finishes, re-render lamps rendered before the cord fix: `rm -r art/out/lamp-*` then run step 3 again, then the pipeline |
 | Feed web app | done, needs collection | feed, signals, stop moment, relight, item, profile, drop, end slide |
 | Taste model + simulation | done on synthetic catalogue | docs/SIMULATION.md, preview/sim_compare.svg. 2 ranker unit tests fail honestly (bandit/breed lean too slowly in that scenario). Re-run sim on real catalogue when collection is done |
 | Direction / character / sound / manifest / tuning / quality | done (first version) | |
 | Server (breed + live render + AI mock) | done | `server/app.py`; not yet demoed from a browser session |
 | Brand-likeness checker | done | 13/462 held for review (docs/BRAND_CHECK.md) |
-| Business docs | todo | |
-| Quality loop / fake test / e2e 200 | todo | capture script `web/scripts/capture.cjs`; e2e `web/e2e/journey.spec.ts` |
+| Business docs | done | docs/business/ (subagent, web-sourced; start with the ring) |
+| Quality loop | 2 of 8 rounds | Rounds logged in docs/PASSES.md; capture `node web/scripts/capture.cjs <n>` with `npx vite --port 5173` running |
+| Fake test | round 1: 14/30 fake | Fixes needed: watches (hover + blank dials, `art/blender/products/watch.py`), chair back symmetry, glasses rims. Lamp cord fixed |
+| e2e 200 items | scroll+profile+drop passed; last assertion updated, rerun in progress | `cd web && npm run e2e` |
 | Improvement passes | not started | |
 
 ## Blocked / denied
@@ -34,6 +36,8 @@ Read this first after any restart. Newest log entries at the top.
 - Usage expected to run out ~2 h after 2026-12-21 restart; commit every 15 min.
 
 ## Log
+
+- 2026-12-21 22:50 — QL rounds 1–2 done and fixed, fake test 1 (14/30), brand checker, business docs, sim report. Next: finish render, re-render lamps, fix watch pose/dials, rerun fake test, QL rounds 3–8, then improvement passes.
 
 - 2026-12-21 — Resumed. Committed subagent WIP. Draft-rendered all six types (they work). Started collection render.
 - 2026-12-17 — Foundation, engine, Blender stage (spot key on sweep), mug builder, feed app, server, docs. e2e journey timed out (only mugs in catalogue → long dwell every item); fixed test pacing.
